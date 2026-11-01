@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-10-12T01:52:57.125Z",
+  "generatedAt": "2026-11-01T06:11:56.777Z",
   "source": "Wikidata (CC0), UNESCO World Heritage list",
   "count": 173
  },
@@ -11,14 +11,6 @@
     "Tassili n'Ajjer",
     "Timgad",
     "Djemila"
-   ]
-  },
-  "ALB": {
-   "count": 5,
-   "examples": [
-    "Butrint",
-    "Historic Centres of Berat and Gjirokastër",
-    "Venetian Acropolis Castle"
    ]
   },
   "AFG": {
@@ -33,24 +25,32 @@
     "Madriu-Perafita-Claror Valley"
    ]
   },
-  "ATG": {
-   "count": 6,
-   "examples": [
-    "Nelson's Dockyard",
-    "Fort Berkeley",
-    "Clarence House"
-   ]
-  },
   "AGO": {
    "count": 1,
    "examples": [
     "M'banza-Kongo"
    ]
   },
+  "ALB": {
+   "count": 5,
+   "examples": [
+    "Butrint",
+    "Historic Centres of Berat and Gjirokastër",
+    "Venetian Acropolis Castle"
+   ]
+  },
   "ARM": {
    "count": 3,
    "examples": [
     "Monasteries of Haghpat and Sanahin"
+   ]
+  },
+  "ATG": {
+   "count": 6,
+   "examples": [
+    "Nelson's Dockyard",
+    "Fort Berkeley",
+    "Clarence House"
    ]
   },
   "ARG": {
@@ -76,19 +76,19 @@
     "Hyrcanian Forests"
    ]
   },
+  "BHR": {
+   "count": 3,
+   "examples": [
+    "Qal’at al Bahrain",
+    "Bahrain Pearling Trail"
+   ]
+  },
   "AUT": {
    "count": 14,
    "examples": [
     "Neusiedl Lake",
     "Wachau",
     "prehistoric pile dwellings around the Alps"
-   ]
-  },
-  "BHR": {
-   "count": 3,
-   "examples": [
-    "Qal’at al Bahrain",
-    "Bahrain Pearling Trail"
    ]
   },
   "BGD": {
@@ -98,32 +98,24 @@
     "Sundarbans Reserved Forest"
    ]
   },
-  "BRB": {
-   "count": 1,
-   "examples": [
-    "Garrison Historic Area"
-   ]
-  },
   "BLR": {
-   "count": 50,
+   "count": 28,
    "examples": [
     "Struve Geodetic Arc",
     "Białowieża Forest",
     "Mir Castle Complex"
    ]
   },
-  "BEL": {
-   "count": 62,
-   "examples": [
-    "Grand-Place",
-    "Tournai Cathedral",
-    "Stoclet Palace"
-   ]
-  },
   "BLZ": {
    "count": 1,
    "examples": [
     "Belize Barrier Reef"
+   ]
+  },
+  "BRB": {
+   "count": 1,
+   "examples": [
+    "Garrison Historic Area"
    ]
   },
   "BEN": {
@@ -134,6 +126,14 @@
     "W-Arly-Pendjari Complex"
    ]
   },
+  "BIH": {
+   "count": 5,
+   "examples": [
+    "Mehmed Paša Sokolović Bridge",
+    "Vjetrenica",
+    "Old Bridge Area of the Old City of Mostar"
+   ]
+  },
   "BOL": {
    "count": 9,
    "examples": [
@@ -142,12 +142,12 @@
     "Inca road system"
    ]
   },
-  "BIH": {
-   "count": 5,
+  "BEL": {
+   "count": 62,
    "examples": [
-    "Mehmed Paša Sokolović Bridge",
-    "Vjetrenica",
-    "Old Bridge Area of the Old City of Mostar"
+    "Grand-Place",
+    "Tournai Cathedral",
+    "Stoclet Palace"
    ]
   },
   "BWA": {
@@ -187,14 +187,6 @@
     "Cidade Velha"
    ]
   },
-  "KHM": {
-   "count": 5,
-   "examples": [
-    "Preah Vihear Temple",
-    "Koh Ker",
-    "Sambor Prei Kuk"
-   ]
-  },
   "CMR": {
    "count": 4,
    "examples": [
@@ -211,11 +203,12 @@
     "Nahanni National Park Reserve"
    ]
   },
-  "CAF": {
-   "count": 2,
+  "KHM": {
+   "count": 5,
    "examples": [
-    "Manovo-Gounda St. Floris National Park",
-    "Sangha Trinational"
+    "Preah Vihear Temple",
+    "Koh Ker",
+    "Sambor Prei Kuk"
    ]
   },
   "TCD": {
@@ -223,6 +216,13 @@
    "examples": [
     "Ennedi Plateau",
     "Lakes of Ounianga"
+   ]
+  },
+  "CAF": {
+   "count": 2,
+   "examples": [
+    "Manovo-Gounda St. Floris National Park",
+    "Sangha Trinational"
    ]
   },
   "CHL": {
@@ -241,25 +241,9 @@
     "Los Katíos National Park"
    ]
   },
-  "CHN": {
-   "count": 87,
-   "examples": [
-    "Mount Tai",
-    "Grand Canal",
-    "Temple of Heaven"
-   ]
-  },
   "COM": {
    "count": 1,
    "examples": []
-  },
-  "HRV": {
-   "count": 11,
-   "examples": [
-    "Plitvice Lakes National Park",
-    "Šibenik Cathedral",
-    "Euphrasian Basilica"
-   ]
   },
   "CRI": {
    "count": 5,
@@ -267,6 +251,14 @@
     "Stone spheres of Costa Rica",
     "Cocos Island National Park",
     "Talamanca Range-La Amistad Reserves"
+   ]
+  },
+  "CHN": {
+   "count": 87,
+   "examples": [
+    "Mount Tai",
+    "Grand Canal",
+    "Temple of Heaven"
    ]
   },
   "CUB": {
@@ -277,18 +269,18 @@
     "Desembarco del Granma National Park"
    ]
   },
+  "HRV": {
+   "count": 11,
+   "examples": [
+    "Plitvice Lakes National Park",
+    "Šibenik Cathedral",
+    "Euphrasian Basilica"
+   ]
+  },
   "CUW": {
    "count": 2,
    "examples": [
     "Fortkerk"
-   ]
-  },
-  "CYP": {
-   "count": 3,
-   "examples": [
-    "Khirokitia",
-    "Painted Churches in the Troödos Region",
-    "Paphos"
    ]
   },
   "CZE": {
@@ -299,18 +291,20 @@
     "Holašovice"
    ]
   },
+  "CYP": {
+   "count": 3,
+   "examples": [
+    "Khirokitia",
+    "Painted Churches in the Troödos Region",
+    "Paphos"
+   ]
+  },
   "DNK": {
    "count": 11,
    "examples": [
     "Kronborg Castle",
     "Roskilde Cathedral",
     "Christiansfeld"
-   ]
-  },
-  "DMA": {
-   "count": 1,
-   "examples": [
-    "Morne Trois Pitons National Park"
    ]
   },
   "DOM": {
@@ -328,12 +322,16 @@
     "Garamba National Park"
    ]
   },
-  "ECU": {
-   "count": 7,
+  "DMA": {
+   "count": 1,
    "examples": [
-    "Quito",
-    "Galapagos Islands",
-    "Inca road system"
+    "Morne Trois Pitons National Park"
+   ]
+  },
+  "SLV": {
+   "count": 1,
+   "examples": [
+    "Joya de Cerén"
    ]
   },
   "EGY": {
@@ -342,12 +340,6 @@
     "Abu Mena",
     "Wadi Al-Hitan",
     "Islamic Cairo"
-   ]
-  },
-  "SLV": {
-   "count": 1,
-   "examples": [
-    "Joya de Cerén"
    ]
   },
   "EST": {
@@ -363,18 +355,20 @@
     "Asmara: A Modernist African City"
    ]
   },
+  "ECU": {
+   "count": 7,
+   "examples": [
+    "Quito",
+    "Galapagos Islands",
+    "Inca road system"
+   ]
+  },
   "ETH": {
    "count": 14,
    "examples": [
     "Axum",
     "Omo River",
     "Simien Mountains National Park"
-   ]
-  },
-  "FJI": {
-   "count": 1,
-   "examples": [
-    "Levuka Historical Port Town"
    ]
   },
   "FIN": {
@@ -385,26 +379,24 @@
     "Petäjävesi Old Church"
    ]
   },
-  "FRA": {
-   "count": 100,
-   "examples": [
-    "Palace of Versailles",
-    "Marquesas Islands",
-    "Notre-Dame de Chartres"
-   ]
-  },
   "GAB": {
    "count": 2,
    "examples": [
     "Ivindo National Park"
    ]
   },
-  "GEO": {
-   "count": 4,
+  "FJI": {
+   "count": 1,
    "examples": [
-    "Gelati Monastery",
-    "Colchic Rainforests and Wetlands",
-    "Historical Monuments of Mtskheta"
+    "Levuka Historical Port Town"
+   ]
+  },
+  "FRA": {
+   "count": 100,
+   "examples": [
+    "Palace of Versailles",
+    "Marquesas Islands",
+    "Notre-Dame de Chartres"
    ]
   },
   "DEU": {
@@ -415,18 +407,18 @@
     "Aachen Cathedral"
    ]
   },
+  "GEO": {
+   "count": 4,
+   "examples": [
+    "Gelati Monastery",
+    "Colchic Rainforests and Wetlands",
+    "Historical Monuments of Mtskheta"
+   ]
+  },
   "GHA": {
    "count": 2,
    "examples": [
     "Asante Traditional Buildings"
-   ]
-  },
-  "GRL": {
-   "count": 3,
-   "examples": [
-    "Ilulissat Icefjord",
-    "Kujataa",
-    "Aasivissuit–Nipisat"
    ]
   },
   "GRC": {
@@ -437,18 +429,26 @@
     "Olympia"
    ]
   },
-  "GTM": {
-   "count": 5,
+  "GRL": {
+   "count": 3,
    "examples": [
-    "Quiriguá",
-    "Takalik Abaj",
-    "Tikal National Park"
+    "Ilulissat Icefjord",
+    "Kujataa",
+    "Aasivissuit–Nipisat"
    ]
   },
   "GIN": {
    "count": 1,
    "examples": [
     "Mount Nimba Strict Nature Reserve"
+   ]
+  },
+  "GTM": {
+   "count": 5,
+   "examples": [
+    "Quiriguá",
+    "Takalik Abaj",
+    "Tikal National Park"
    ]
   },
   "GNB": {
@@ -488,14 +488,6 @@
     "Vatnajökull National Park"
    ]
   },
-  "IND": {
-   "count": 57,
-   "examples": [
-    "Taj Mahal",
-    "Jaipur",
-    "Fatehpur Sikri"
-   ]
-  },
   "IDN": {
    "count": 13,
    "examples": [
@@ -509,14 +501,7 @@
    "examples": [
     "Persepolis",
     "Susa",
-    "Bam"
-   ]
-  },
-  "IRL": {
-   "count": 2,
-   "examples": [
-    "Skellig Michael",
-    "Brú na Bóinne"
+    "Naqsh-e Jahan Square"
    ]
   },
   "IRQ": {
@@ -525,6 +510,13 @@
     "Samarra",
     "Assur",
     "Hatra"
+   ]
+  },
+  "IRL": {
+   "count": 2,
+   "examples": [
+    "Skellig Michael",
+    "Brú na Bóinne"
    ]
   },
   "ITA": {
@@ -541,6 +533,14 @@
     "Acre",
     "Masada",
     "White City"
+   ]
+  },
+  "IND": {
+   "count": 57,
+   "examples": [
+    "Taj Mahal",
+    "Jaipur",
+    "Fatehpur Sikri"
    ]
   },
   "CIV": {
@@ -567,20 +567,20 @@
     "Itsukushima Shrine"
    ]
   },
-  "JOR": {
-   "count": 8,
-   "examples": [
-    "Petra",
-    "Wadi Rum",
-    "Salt"
-   ]
-  },
   "KAZ": {
    "count": 7,
    "examples": [
     "Mausoleum of Khoja Ahmed Yasawi",
     "Tamgaly",
     "Cold Winter Deserts of Turan"
+   ]
+  },
+  "JOR": {
+   "count": 8,
+   "examples": [
+    "Petra",
+    "Wadi Rum",
+    "Salt"
    ]
   },
   "KEN": {
@@ -595,14 +595,6 @@
    "count": 1,
    "examples": [
     "Phoenix Islands Protected Area"
-   ]
-  },
-  "KGZ": {
-   "count": 4,
-   "examples": [
-    "Sulaiman-Too",
-    "Burana Tower",
-    "Western Tian Shan"
    ]
   },
   "LAO": {
@@ -627,6 +619,14 @@
     "Baalbek",
     "Byblos",
     "Anjar"
+   ]
+  },
+  "KGZ": {
+   "count": 4,
+   "examples": [
+    "Sulaiman-Too",
+    "Burana Tower",
+    "Western Tian Shan"
    ]
   },
   "LSO": {
@@ -663,20 +663,12 @@
     "Rainforests of the Atsinanana"
    ]
   },
-  "MWI": {
-   "count": 3,
+  "MLI": {
+   "count": 4,
    "examples": [
-    "Lake Malawi National Park",
-    "Mulanje Massif",
-    "Chongoni Rock Art Area"
-   ]
-  },
-  "MYS": {
-   "count": 6,
-   "examples": [
-    "Kinabalu Park",
-    "Gunung Mulu National Park",
-    "Niah National Park"
+    "Timbuktu",
+    "Bandiagara Escarpment",
+    "Old Towns of Djenné"
    ]
   },
   "MLT": {
@@ -687,12 +679,12 @@
     "Megalithic Temples of Malta"
    ]
   },
-  "MLI": {
-   "count": 4,
+  "MWI": {
+   "count": 3,
    "examples": [
-    "Timbuktu",
-    "Bandiagara Escarpment",
-    "Old Towns of Djenné"
+    "Lake Malawi National Park",
+    "Mulanje Massif",
+    "Chongoni Rock Art Area"
    ]
   },
   "MHL": {
@@ -707,19 +699,19 @@
     "Banc d'Arguin National Park"
    ]
   },
+  "MYS": {
+   "count": 6,
+   "examples": [
+    "Kinabalu Park",
+    "Gunung Mulu National Park",
+    "Niah National Park"
+   ]
+  },
   "MUS": {
    "count": 2,
    "examples": [
     "Aapravasi Ghat",
     "Le Morne Brabant"
-   ]
-  },
-  "MEX": {
-   "count": 51,
-   "examples": [
-    "Chichen Itza",
-    "Teotihuacan",
-    "Palenque"
    ]
   },
   "FSM": {
@@ -732,6 +724,14 @@
    "count": 1,
    "examples": [
     "Struve Geodetic Arc"
+   ]
+  },
+  "MEX": {
+   "count": 51,
+   "examples": [
+    "Chichen Itza",
+    "Teotihuacan",
+    "Palenque"
    ]
   },
   "MNG": {
@@ -754,13 +754,6 @@
     "Rabat",
     "Aït Benhaddou",
     "Volubilis"
-   ]
-  },
-  "MMR": {
-   "count": 2,
-   "examples": [
-    "Bagan",
-    "Pyu Ancient Cities"
    ]
   },
   "MOZ": {
@@ -800,12 +793,11 @@
     "Ruínas de León Viejo"
    ]
   },
-  "NER": {
-   "count": 3,
+  "MMR": {
+   "count": 2,
    "examples": [
-    "Aïr and Ténéré National Nature Reserve",
-    "W-Arly-Pendjari Complex",
-    "Historic Center of Agadez"
+    "Bagan",
+    "Pyu Ancient Cities"
    ]
   },
   "NGA": {
@@ -824,14 +816,6 @@
     "Historic Monuments and Sites in Kaesong"
    ]
   },
-  "OMN": {
-   "count": 7,
-   "examples": [
-    "Bahla Fort",
-    "Aflaj Irrigation System of Oman",
-    "Land of Frankincense"
-   ]
-  },
   "MKD": {
    "count": 5,
    "examples": [
@@ -840,12 +824,28 @@
     "Slatinski Izvor"
    ]
   },
+  "NER": {
+   "count": 3,
+   "examples": [
+    "Aïr and Ténéré National Nature Reserve",
+    "W-Arly-Pendjari Complex",
+    "Historic Center of Agadez"
+   ]
+  },
   "NOR": {
    "count": 12,
    "examples": [
     "Struve Geodetic Arc",
     "Urnes Stave Church",
     "Bryggen"
+   ]
+  },
+  "OMN": {
+   "count": 7,
+   "examples": [
+    "Bahla Fort",
+    "Aflaj Irrigation System of Oman",
+    "Land of Frankincense"
    ]
   },
   "PLW": {
@@ -862,6 +862,12 @@
     "The Colonial Transisthmian Route of Panamá"
    ]
   },
+  "PNG": {
+   "count": 2,
+   "examples": [
+    "Kuk Swamp"
+   ]
+  },
   "PAK": {
    "count": 6,
    "examples": [
@@ -870,23 +876,9 @@
     "Rohtas Fort"
    ]
   },
-  "PNG": {
-   "count": 2,
-   "examples": [
-    "Kuk Swamp"
-   ]
-  },
   "PRY": {
    "count": 2,
    "examples": []
-  },
-  "POL": {
-   "count": 18,
-   "examples": [
-    "Białowieża Forest",
-    "Malbork Castle",
-    "Centennial Hall"
-   ]
   },
   "PHL": {
    "count": 7,
@@ -896,12 +888,12 @@
     "Rice Terraces of the Philippine Cordilleras"
    ]
   },
-  "PER": {
-   "count": 73,
+  "POL": {
+   "count": 18,
    "examples": [
-    "Cusco",
-    "Nazca Lines",
-    "Chan Chan"
+    "Białowieża Forest",
+    "Malbork Castle",
+    "Centennial Hall"
    ]
   },
   "PRT": {
@@ -912,6 +904,20 @@
     "Alcobaça Monastery"
    ]
   },
+  "QAT": {
+   "count": 1,
+   "examples": [
+    "Zubarah"
+   ]
+  },
+  "PER": {
+   "count": 72,
+   "examples": [
+    "Cusco",
+    "Nazca Lines",
+    "Chan Chan"
+   ]
+  },
   "COG": {
    "count": 2,
    "examples": [
@@ -919,10 +925,10 @@
     "Odzala National Park"
    ]
   },
-  "QAT": {
-   "count": 1,
+  "RWA": {
+   "count": 4,
    "examples": [
-    "Zubarah"
+    "Nyungwe Forest"
    ]
   },
   "ROU": {
@@ -941,22 +947,16 @@
     "Curonian Spit"
    ]
   },
-  "RWA": {
-   "count": 4,
+  "LCA": {
+   "count": 1,
    "examples": [
-    "Nyungwe Forest"
+    "Pitons"
    ]
   },
   "KNA": {
    "count": 1,
    "examples": [
     "Brimstone Hill Fortress National Park"
-   ]
-  },
-  "LCA": {
-   "count": 1,
-   "examples": [
-    "Pitons"
    ]
   },
   "SMR": {
@@ -977,20 +977,19 @@
     "Djoudj National Bird Sanctuary"
    ]
   },
-  "SRB": {
-   "count": 7,
-   "examples": [
-    "Studenica monastery",
-    "Gamzigrad",
-    "Visoki Dečani"
-   ]
-  },
   "SAU": {
    "count": 8,
    "examples": [
     "Hegra",
     "Al-Ahsa Oasis",
     "Rock Art in the Hail Region of Saudi Arabia"
+   ]
+  },
+  "SYC": {
+   "count": 2,
+   "examples": [
+    "Aldabra",
+    "Vallée de Mai"
    ]
   },
   "SLE": {
@@ -1006,11 +1005,12 @@
     "Singapore Botanic Gardens"
    ]
   },
-  "SYC": {
-   "count": 2,
+  "SRB": {
+   "count": 7,
    "examples": [
-    "Aldabra",
-    "Vallée de Mai"
+    "Studenica monastery",
+    "Gamzigrad",
+    "Visoki Dečani"
    ]
   },
   "SVN": {
@@ -1029,18 +1029,32 @@
     "wooden churches of the Slovak Carpathians"
    ]
   },
-  "SLB": {
-   "count": 1,
-   "examples": [
-    "East Rennell"
-   ]
-  },
   "ZAF": {
    "count": 12,
    "examples": [
     "Vredefort crater",
     "Cradle of Humankind",
     "Richtersveld"
+   ]
+  },
+  "SSD": {
+   "count": 1,
+   "examples": [
+    "Boma-Badingilo Migratory Landscape"
+   ]
+  },
+  "ESP": {
+   "count": 94,
+   "examples": [
+    "San Cristóbal de La Laguna",
+    "Cave of Altamira",
+    "Mosque-Cathedral of Cordoba"
+   ]
+  },
+  "SLB": {
+   "count": 1,
+   "examples": [
+    "East Rennell"
    ]
   },
   "KOR": {
@@ -1051,18 +1065,12 @@
     "Hwaseong Fortress"
    ]
   },
-  "SSD": {
-   "count": 1,
+  "SUR": {
+   "count": 4,
    "examples": [
-    "Boma-Badingilo Migratory Landscape"
-   ]
-  },
-  "ESP": {
-   "count": 93,
-   "examples": [
-    "San Cristóbal de La Laguna",
-    "Cave of Altamira",
-    "Mosque-Cathedral of Cordoba"
+    "Central Suriname Nature Reserve",
+    "Jodensavanne",
+    "Historic Inner City of Paramaribo"
    ]
   },
   "LKA": {
@@ -1079,12 +1087,12 @@
     "Archaeological Sites of the Island of Meroe"
    ]
   },
-  "SUR": {
-   "count": 4,
+  "SYR": {
+   "count": 10,
    "examples": [
-    "Central Suriname Nature Reserve",
-    "Jodensavanne",
-    "Historic Inner City of Paramaribo"
+    "Palmyra",
+    "Bosra",
+    "Dead Cities"
    ]
   },
   "CHE": {
@@ -1101,22 +1109,6 @@
     "Struve Geodetic Arc",
     "Drottningholm Palace",
     "Skogskyrkogården"
-   ]
-  },
-  "SYR": {
-   "count": 10,
-   "examples": [
-    "Palmyra",
-    "Bosra",
-    "Dead Cities"
-   ]
-  },
-  "TZA": {
-   "count": 7,
-   "examples": [
-    "Serengeti National Park",
-    "Ngorongoro Conservation Area",
-    "Stone Town"
    ]
   },
   "TJK": {
@@ -1142,18 +1134,18 @@
     "Stone Circles of Senegambia"
    ]
   },
+  "TZA": {
+   "count": 7,
+   "examples": [
+    "Serengeti National Park",
+    "Ngorongoro Conservation Area",
+    "Stone Town"
+   ]
+  },
   "TGO": {
    "count": 1,
    "examples": [
     "Koutammakou"
-   ]
-  },
-  "TUR": {
-   "count": 22,
-   "examples": [
-    "Troy",
-    "Göbekli Tepe",
-    "Çatalhöyük"
    ]
   },
   "TUN": {
@@ -1172,12 +1164,20 @@
     "Nisa"
    ]
   },
-  "UKR": {
-   "count": 11,
+  "TUR": {
+   "count": 22,
    "examples": [
-    "Danube Delta",
-    "Struve Geodetic Arc",
-    "Saint Sophia Cathedral"
+    "Troy",
+    "Göbekli Tepe",
+    "Çatalhöyük"
+   ]
+  },
+  "UGA": {
+   "count": 3,
+   "examples": [
+    "Kasubi Tombs",
+    "Bwindi Impenetrable National Park",
+    "Rwenzori Mountains National Park"
    ]
   },
   "ARE": {
@@ -1187,12 +1187,12 @@
     "Wadi Wurayah"
    ]
   },
-  "UGA": {
-   "count": 3,
+  "UKR": {
+   "count": 11,
    "examples": [
-    "Kasubi Tombs",
-    "Bwindi Impenetrable National Park",
-    "Rwenzori Mountains National Park"
+    "Danube Delta",
+    "Struve Geodetic Arc",
+    "Saint Sophia Cathedral"
    ]
   },
   "GBR": {
@@ -1231,18 +1231,25 @@
     "Chief Roi Mata’s Domain"
    ]
   },
-  "VAT": {
-   "count": 2,
-   "examples": [
-    "Vatican City"
-   ]
-  },
   "VEN": {
    "count": 3,
    "examples": [
     "Canaima National Park",
     "University City of Caracas",
     "Coro and its Port"
+   ]
+  },
+  "VAT": {
+   "count": 2,
+   "examples": [
+    "Vatican City"
+   ]
+  },
+  "ZMB": {
+   "count": 2,
+   "examples": [
+    "Victoria Falls",
+    "Mosi-oa-Tunya / Victoria Falls"
    ]
   },
   "VNM": {
@@ -1259,13 +1266,6 @@
     "Shibam",
     "Zabid",
     "Socotra Archipelago"
-   ]
-  },
-  "ZMB": {
-   "count": 2,
-   "examples": [
-    "Victoria Falls",
-    "Mosi-oa-Tunya / Victoria Falls"
    ]
   },
   "ZWE": {

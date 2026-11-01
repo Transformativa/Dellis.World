@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-10-12T01:52:16.981Z",
+  "generatedAt": "2026-11-01T06:10:19.191Z",
   "source": "Wikidata (CC0)",
   "count": 26
  },
@@ -55,7 +55,7 @@
     {
      "name": "Al-Kamil",
      "desc": "Ayyubid Sultan of Egypt from 1218 to 1238",
-     "sl": 38
+     "sl": 39
     }
    ]
   },
@@ -72,6 +72,11 @@
    "population": 4373000,
    "languages": [],
    "famous": [
+    {
+     "name": "Indira Bajramović",
+     "desc": "Roma activist and economist",
+     "sl": 29
+    },
     {
      "name": "Bronisława Wajs",
      "desc": "Polish-Romani classical poet and singer",
@@ -90,12 +95,7 @@
     {
      "name": "Louise Doughty",
      "desc": "English novelist, playwright and journalist",
-     "sl": 13
-    },
-    {
-     "name": "Anca Parghel",
-     "desc": "Singer, music teacher",
-     "sl": 12
+     "sl": 14
     }
    ]
   },
@@ -112,7 +112,7 @@
     {
      "name": "Rabindranath Tagore",
      "desc": "Bengali poet, philosopher and polymath (1861–1941)",
-     "sl": 246
+     "sl": 248
     },
     {
      "name": "Arifur Rahman",
@@ -139,7 +139,7 @@
     {
      "name": "Zayn Malik",
      "desc": "English singer",
-     "sl": 78
+     "sl": 79
     },
     {
      "name": "Kunal Nayyar",
@@ -221,17 +221,17 @@
     {
      "name": "Nh. Dini",
      "desc": "Indonesian writer (1936-2018)",
-     "sl": 20
+     "sl": 21
     },
     {
      "name": "Krisdayanti",
      "desc": "Indonesian singer and actress",
-     "sl": 20
+     "sl": 21
     },
     {
      "name": "Tiara Andini",
      "desc": "Indonesian singer and actress (born 2001)",
-     "sl": 20
+     "sl": 21
     },
     {
      "name": "Inul Daratista",
@@ -352,7 +352,7 @@
     {
      "name": "Al-Muazzam Turanshah",
      "desc": "Sultan of Egypt 1249-1250",
-     "sl": 27
+     "sl": 28
     }
    ]
   },
@@ -430,12 +430,12 @@
     {
      "name": "Albert Einstein",
      "desc": "German-born theoretical physicist (1879–1955)",
-     "sl": 321
+     "sl": 322
     },
     {
      "name": "Sarah Bernhardt",
      "desc": "French stage actress, painter and sculptor (1844–1923)",
-     "sl": 194
+     "sl": 195
     },
     {
      "name": "Steven Spielberg",
@@ -450,7 +450,7 @@
     {
      "name": "Gustav Mahler",
      "desc": "Austrian late-Romantic composer (1860–1911)",
-     "sl": 152
+     "sl": 153
     }
    ]
   },
@@ -467,7 +467,7 @@
     {
      "name": "Garry Kasparov",
      "desc": "Russian chess grandmaster and activist",
-     "sl": 119
+     "sl": 120
     },
     {
      "name": "Aram Khachaturian",
@@ -505,7 +505,7 @@
    "famous": [
     {
      "name": "Wole Soyinka",
-     "desc": "Nigerian writer (born 1934)",
+     "desc": "Nigerian writer and playwright (born 1934)",
      "sl": 112
     },
     {
@@ -516,7 +516,7 @@
     {
      "name": "Fela Kuti",
      "desc": "Nigerian musician and activist (1938–1997)",
-     "sl": 54
+     "sl": 55
     },
     {
      "name": "Funmilayo Ransome-Kuti",
@@ -546,7 +546,7 @@
     {
      "name": "Chimamanda Ngozi Adichie",
      "desc": "Nigerian writer (born 1977)",
-     "sl": 96
+     "sl": 98
     },
     {
      "name": "Giannis Antetokounmpo",
@@ -828,9 +828,9 @@
      "sl": 9
     },
     {
-     "name": "Luci Tapahonso",
-     "desc": "Navaho poet laureate",
-     "sl": 7
+     "name": "Raven Chacon",
+     "desc": "Navajo composer and artist (born 1977)",
+     "sl": 8
     }
    ]
   },
@@ -852,7 +852,7 @@
     {
      "name": "Tagaq",
      "desc": "Canadian singer and author",
-     "sl": 19
+     "sl": 20
     },
     {
      "name": "Zacharias Kunuk",
@@ -1030,6 +1030,11 @@
      "sl": 78
     },
     {
+     "name": "P. Ramlee",
+     "desc": "Malaysian singer, actor and film director (1929–1973)",
+     "sl": 65
+    },
+    {
      "name": "Sheikh Muszaphar Shukor",
      "desc": "Malaysian surgeon and spaceflight participant",
      "sl": 37
@@ -1037,17 +1042,12 @@
     {
      "name": "Rossa",
      "desc": "Indonesian singer and actress",
-     "sl": 23
+     "sl": 24
     },
     {
      "name": "Elyana",
      "desc": "Malaysian singer and actress",
      "sl": 18
-    },
-    {
-     "name": "Noraniza Idris",
-     "desc": "Malaysian singer and actress",
-     "sl": 16
     }
    ]
   }
