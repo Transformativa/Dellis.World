@@ -424,6 +424,9 @@ function ParentGate({ onPass, onCancel }: { onPass: () => void; onCancel: () => 
   );
 }
 
+const PRIVACY_URL = "https://dellis.store/world-facts/privacy";
+const TERMS_URL = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
+
 function Paywall({ onClose, onDone }: { onClose: () => void; onDone: () => void }) {
   const s = useS();
   const ins = useSafeAreaInsets();
@@ -441,6 +444,11 @@ function Paywall({ onClose, onDone }: { onClose: () => void; onDone: () => void 
         </Pressable>
         <Pressable onPress={() => setGate(() => async () => { const r = await restore(); setMsg(r.message); if (r.ok) onDone(); })} accessibilityRole="button"><Text style={s.link}>Restore purchase</Text></Pressable>
         {msg ? <Text style={s.muted}>{msg}</Text> : null}
+        <Text style={s.muted}>World Facts Yearly · 1 year · {PRICE_LABEL}, renews automatically</Text>
+        <View style={{ flexDirection: "row", justifyContent: "center", gap: 20 }}>
+          <Pressable onPress={() => setGate(() => () => Linking.openURL(PRIVACY_URL))} accessibilityRole="link"><Text style={s.link}>Privacy Policy</Text></Pressable>
+          <Pressable onPress={() => setGate(() => () => Linking.openURL(TERMS_URL))} accessibilityRole="link"><Text style={s.link}>Terms of Use</Text></Pressable>
+        </View>
         <Pressable onPress={onClose} accessibilityRole="button"><Text style={s.muted}>Maybe later</Text></Pressable>
       </View>
     </View>
