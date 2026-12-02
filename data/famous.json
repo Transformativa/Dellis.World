@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-11-01T06:06:28.677Z",
+  "generatedAt": "2026-12-02T00:00:29.703Z",
   "source": "Wikidata (CC0)",
   "count": 197
  },
@@ -24,7 +24,7 @@
    {
     "name": "Nadia Nadim",
     "desc": "Danish footballer",
-    "sl": 39
+    "sl": 40
    },
    {
     "name": "Inayatullah Khan",
@@ -86,85 +86,31 @@
     "sl": 18
    }
   ],
-  "ATG": [
+  "ARG": [
    {
-    "name": "Daniel Bailey",
-    "desc": "Antiguan sprint athlete",
-    "sl": 25
+    "name": "Lionel Messi",
+    "desc": "Argentine association football player (born 1987)",
+    "sl": 228
    },
    {
-    "name": "Brendan Christian",
-    "desc": "Antigua and Barbuda sprinter",
-    "sl": 21
+    "name": "Jorge Luis Borges",
+    "desc": "Argentine writer, essayist, poet and translator (1899–1986)",
+    "sl": 195
    },
    {
-    "name": "Cejhae Greene",
-    "desc": "Antiguan sprint athlete",
-    "sl": 15
+    "name": "Diego Maradona",
+    "desc": "Argentine football player and manager (1960–2020)",
+    "sl": 176
    },
    {
-    "name": "Sonia Williams",
-    "desc": "Antigua and Barbuda sprinter",
-    "sl": 14
+    "name": "Sergio Agüero",
+    "desc": "Argentine association football player",
+    "sl": 90
    },
    {
-    "name": "Joella Lloyd",
-    "desc": "Antiguan athlete",
-    "sl": 11
-   }
-  ],
-  "AGO": [
-   {
-    "name": "Eduardo Camavinga",
-    "desc": "French footballer (born 2002)",
-    "sl": 60
-   },
-   {
-    "name": "William Carvalho",
-    "desc": "Portuguese association football player",
-    "sl": 45
-   },
-   {
-    "name": "José Manuel Imbamba",
-    "desc": "Angolan Roman Catholic archbishop and university teacher",
-    "sl": 38
-   },
-   {
-    "name": "José Eduardo Agualusa",
-    "desc": "Angolan journalist, writer",
-    "sl": 38
-   },
-   {
-    "name": "Manucho",
-    "desc": "Angolan association football player",
-    "sl": 32
-   }
-  ],
-  "DZA": [
-   {
-    "name": "Assia Djebar",
-    "desc": "French Algerian writer, translator and film director (1936-2015)",
-    "sl": 62
-   },
-   {
-    "name": "Khaled",
-    "desc": "Algerian musician (born 1960)",
-    "sl": 51
-   },
-   {
-    "name": "Islam Slimani",
-    "desc": "Algerian association football player",
-    "sl": 43
-   },
-   {
-    "name": "Sofia Boutella",
-    "desc": "Algerian actress",
-    "sl": 42
-   },
-   {
-    "name": "Imane Khelif",
-    "desc": "Algerian boxer",
-    "sl": 41
+    "name": "Alfredo Di Stéfano",
+    "desc": "Argentine-Spanish association football player (1926–2014)",
+    "sl": 90
    }
   ],
   "ARM": [
@@ -194,58 +140,85 @@
     "sl": 45
    }
   ],
+  "AUS": [
+   {
+    "name": "Cate Blanchett",
+    "desc": "Australian actor and producer (born 1969)",
+    "sl": 134
+   },
+   {
+    "name": "Kylie Minogue",
+    "desc": "Australian singer and actress (born 1968)",
+    "sl": 124
+   },
+   {
+    "name": "Heath Ledger",
+    "desc": "Australian actor (1979–2008)",
+    "sl": 110
+   },
+   {
+    "name": "Hugh Jackman",
+    "desc": "Australian actor and singer (born 1968)",
+    "sl": 106
+   },
+   {
+    "name": "Chris Hemsworth",
+    "desc": "Australian actor (born 1983)",
+    "sl": 95
+   }
+  ],
   "AUT": [
    {
     "name": "Ludwig Wittgenstein",
     "desc": "Austrian philosopher and logician (1889–1951)",
-    "sl": 174
+    "sl": 176
+   },
+   {
+    "name": "Erwin Schrödinger",
+    "desc": "Austrian physicist (1887–1961)",
+    "sl": 166
    },
    {
     "name": "Karl Popper",
-    "desc": "Austrian-British philosopher of science and social and política e falsificationism and for criticism of Plato, Hegel and Marx as totalitarian opponents of open society (1902-1994)",
-    "sl": 129
+    "desc": "Austrian–British philosopher, academic and social commentator (1902-1994)",
+    "sl": 131
    },
    {
     "name": "Elfriede Jelinek",
     "desc": "Austrian playwright and novelist",
-    "sl": 127
+    "sl": 128
    },
    {
     "name": "Stefan Zweig",
     "desc": "Austrian writer (1881–1942)",
     "sl": 127
-   },
-   {
-    "name": "Friedrich Hayek",
-    "desc": "Austrian and British economist (1899–1992)",
-    "sl": 113
    }
   ],
-  "ARG": [
+  "AZE": [
    {
-    "name": "Lionel Messi",
-    "desc": "Argentine association football player (born 1987)",
-    "sl": 227
+    "name": "Shakhriyar Mamedyarov",
+    "desc": "Azerbaijani chess player",
+    "sl": 51
    },
    {
-    "name": "Jorge Luis Borges",
-    "desc": "Argentine writer, essayist, poet and translator (1899–1986)",
-    "sl": 194
+    "name": "Muslim Magomayev",
+    "desc": "Soviet-Azerbaijani singer",
+    "sl": 50
    },
    {
-    "name": "Diego Maradona",
-    "desc": "Argentine football player and manager (1960–2020)",
-    "sl": 176
+    "name": "Teimour Radjabov",
+    "desc": "Azerbaijani chess player",
+    "sl": 49
    },
    {
-    "name": "Sergio Agüero",
-    "desc": "Argentine association football player",
-    "sl": 90
+    "name": "Aygün Kazimova",
+    "desc": "Azerbaijani singer and actress",
+    "sl": 44
    },
    {
-    "name": "Alfredo Di Stéfano",
-    "desc": "Argentine-Spanish association football player (1926–2014)",
-    "sl": 90
+    "name": "Eldar Qasımov",
+    "desc": "Azerbaijani singer",
+    "sl": 42
    }
   ],
   "BHR": [
@@ -275,70 +248,16 @@
     "sl": 21
    }
   ],
-  "AZE": [
-   {
-    "name": "Shakhriyar Mamedyarov",
-    "desc": "Azerbaijani chess player",
-    "sl": 51
-   },
-   {
-    "name": "Muslim Magomayev",
-    "desc": "Soviet-Azerbaijani singer",
-    "sl": 50
-   },
-   {
-    "name": "Teimour Radjabov",
-    "desc": "Azerbaijani chess player",
-    "sl": 49
-   },
-   {
-    "name": "Aygün Kazimova",
-    "desc": "Azerbaijani singer and actress",
-    "sl": 43
-   },
-   {
-    "name": "Eldar Qasımov",
-    "desc": "Azerbaijani singer",
-    "sl": 42
-   }
-  ],
-  "AUS": [
-   {
-    "name": "Cate Blanchett",
-    "desc": "Australian actor and producer (born 1969)",
-    "sl": 134
-   },
-   {
-    "name": "Kylie Minogue",
-    "desc": "Australian singer and actress (born 1968)",
-    "sl": 123
-   },
-   {
-    "name": "Heath Ledger",
-    "desc": "Australian actor (1979–2008)",
-    "sl": 110
-   },
-   {
-    "name": "Hugh Jackman",
-    "desc": "Australian and English actor and singer (born 1968)",
-    "sl": 106
-   },
-   {
-    "name": "Chris Hemsworth",
-    "desc": "Australian actor (born 1983)",
-    "sl": 95
-   }
-  ],
   "BGD": [
    {
     "name": "Muhammad Yunus",
     "desc": "Bangladeshi banker, Nobel Peace Prize recipient and the former Chief Adviser of Bangladesh",
-    "sl": 122
+    "sl": 123
    },
    {
     "name": "Taslima Nasrin",
     "desc": "Author, secular humanist, and feminist",
-    "sl": 68
+    "sl": 69
    },
    {
     "name": "Ali Akbar Khan",
@@ -354,6 +273,87 @@
     "name": "Monica Ali",
     "desc": "British writer, novelist (born 1967)",
     "sl": 28
+   }
+  ],
+  "BRB": [
+   {
+    "name": "Shontelle",
+    "desc": "Barbadian singer and songwriter",
+    "sl": 28
+   },
+   {
+    "name": "Obadele Thompson",
+    "desc": "Barbadian track and field sprinter",
+    "sl": 27
+   },
+   {
+    "name": "Sada Williams",
+    "desc": "Barbadian sprinter",
+    "sl": 23
+   },
+   {
+    "name": "Ramon Gittens",
+    "desc": "Barbadian Olympic athlete",
+    "sl": 17
+   },
+   {
+    "name": "Kamau Brathwaite",
+    "desc": "Barbadian poet (1930–2020)",
+    "sl": 15
+   }
+  ],
+  "BLR": [
+   {
+    "name": "Victoria Azarenka",
+    "desc": "Belarusian tennis player",
+    "sl": 76
+   },
+   {
+    "name": "Aryna Sabalenka",
+    "desc": "Belarusian tennis player",
+    "sl": 58
+   },
+   {
+    "name": "Olga Korbut",
+    "desc": "Belarusian gymnast (*1955)",
+    "sl": 57
+   },
+   {
+    "name": "Sergei Aleinikov",
+    "desc": "Soviet and Belarusian association football player",
+    "sl": 53
+   },
+   {
+    "name": "Boris Gelfand",
+    "desc": "Belarusian-Israeli chess player",
+    "sl": 52
+   }
+  ],
+  "BEL": [
+   {
+    "name": "Maurice Maeterlinck",
+    "desc": "Belgian playwright and essayist (1862–1949)",
+    "sl": 132
+   },
+   {
+    "name": "Leopold II of Belgium",
+    "desc": "King of the Belgians from 1865 to 1909 (1835–1909)",
+    "sl": 96
+   },
+   {
+    "name": "Jean-Claude Van Damme",
+    "desc": "Belgian actor and martial artist (born 1960)",
+    "sl": 95
+   },
+   {
+    "name": "Kevin De Bruyne",
+    "desc": "Belgian association football player (born 1991)",
+    "sl": 94
+   },
+   {
+    "name": "Marguerite Yourcenar",
+    "desc": "French novelist and essayist (1903-1987)",
+    "sl": 93
    }
   ],
   "BLZ": [
@@ -383,114 +383,6 @@
     "sl": 13
    }
   ],
-  "BRB": [
-   {
-    "name": "Rihanna",
-    "desc": "Barbadian singer (born 1988)",
-    "sl": 157
-   },
-   {
-    "name": "Shontelle",
-    "desc": "Barbadian singer and songwriter",
-    "sl": 28
-   },
-   {
-    "name": "Obadele Thompson",
-    "desc": "Barbadian track and field sprinter",
-    "sl": 27
-   },
-   {
-    "name": "Sada Williams",
-    "desc": "Barbadian sprinter",
-    "sl": 23
-   },
-   {
-    "name": "Ramon Gittens",
-    "desc": "Barbadian Olympic athlete",
-    "sl": 17
-   }
-  ],
-  "BMU": [
-   {
-    "name": "Arantxa King",
-    "desc": "Olympic long jumper",
-    "sl": 7
-   },
-   {
-    "name": "Rebecca Heyliger",
-    "desc": "Bermudian swimmer",
-    "sl": 7
-   },
-   {
-    "name": "Richard Saunders",
-    "desc": "Bermudian-American photographer (1922–1987)",
-    "sl": 5
-   },
-   {
-    "name": "Sam Nusum",
-    "desc": "Bermudian footballer",
-    "sl": 5
-   },
-   {
-    "name": "Julian Fletcher",
-    "desc": "Bermudian swimmer",
-    "sl": 5
-   }
-  ],
-  "BTN": [
-   {
-    "name": "Jigme Singye Wangchuck",
-    "desc": "King of Bhutan from 1972–2006",
-    "sl": 60
-   },
-   {
-    "name": "Jetsun Pema",
-    "desc": "Queen consort of Bhutan as the wife of King Jigme Khesar Namgyel Wangchuck",
-    "sl": 47
-   },
-   {
-    "name": "Jigme Dorji Wangchuck",
-    "desc": "King of Bhutan (1929-1972)",
-    "sl": 47
-   },
-   {
-    "name": "Ugyen Wangchuck",
-    "desc": "King of Bhutan (1862-1926)",
-    "sl": 41
-   },
-   {
-    "name": "Jigme Wangchuck",
-    "desc": "King of Bhutan (1906-1952)",
-    "sl": 36
-   }
-  ],
-  "BLR": [
-   {
-    "name": "Victoria Azarenka",
-    "desc": "Belarusian tennis player",
-    "sl": 76
-   },
-   {
-    "name": "Aryna Sabalenka",
-    "desc": "Belarusian tennis player",
-    "sl": 58
-   },
-   {
-    "name": "Olga Korbut",
-    "desc": "Belarusian gymnast (*1955)",
-    "sl": 57
-   },
-   {
-    "name": "Sergei Aleinikov",
-    "desc": "Soviet and Belarusian association football player",
-    "sl": 53
-   },
-   {
-    "name": "Aliaksandr Hleb",
-    "desc": "Belarusian footballer",
-    "sl": 52
-   }
-  ],
   "BEN": [
    {
     "name": "Angelique Kidjo",
@@ -516,6 +408,60 @@
     "name": "Isabelle Yacoubou",
     "desc": "French basketball player (born 1986)",
     "sl": 29
+   }
+  ],
+  "BMU": [
+   {
+    "name": "Rebecca Heyliger",
+    "desc": "Bermudian swimmer",
+    "sl": 7
+   },
+   {
+    "name": "Arantxa King",
+    "desc": "Olympic long jumper",
+    "sl": 7
+   },
+   {
+    "name": "Julian Fletcher",
+    "desc": "Bermudian swimmer",
+    "sl": 5
+   },
+   {
+    "name": "Sam Nusum",
+    "desc": "Bermudian footballer",
+    "sl": 5
+   },
+   {
+    "name": "Hazzard Dill",
+    "desc": "Bermudian sprinter (1918-2001)",
+    "sl": 4
+   }
+  ],
+  "BTN": [
+   {
+    "name": "Jigme Singye Wangchuck",
+    "desc": "King of Bhutan from 1972–2006",
+    "sl": 60
+   },
+   {
+    "name": "Jetsun Pema",
+    "desc": "Queen consort of Bhutan as the wife of King Jigme Khesar Namgyel Wangchuck",
+    "sl": 48
+   },
+   {
+    "name": "Jigme Dorji Wangchuck",
+    "desc": "King of Bhutan (1929-1972)",
+    "sl": 47
+   },
+   {
+    "name": "Ugyen Wangchuck",
+    "desc": "King of Bhutan (1862-1926)",
+    "sl": 41
+   },
+   {
+    "name": "Jigme Wangchuck",
+    "desc": "King of Bhutan (1906-1952)",
+    "sl": 36
    }
   ],
   "BOL": [
@@ -545,31 +491,26 @@
     "sl": 25
    }
   ],
-  "BIH": [
+  "AGO": [
    {
-    "name": "Edin Džeko",
-    "desc": "Bosnian association football player",
-    "sl": 69
+    "name": "Eduardo Camavinga",
+    "desc": "French footballer (born 2002)",
+    "sl": 60
    },
    {
-    "name": "Miralem Pjanić",
-    "desc": "Bosnian association football player",
-    "sl": 57
+    "name": "William Carvalho",
+    "desc": "Portuguese association football player",
+    "sl": 45
    },
    {
-    "name": "Ivica Osim",
-    "desc": "Bosnian association football player and manager (1941–2022)",
-    "sl": 55
+    "name": "José Eduardo Agualusa",
+    "desc": "Angolan journalist, writer",
+    "sl": 38
    },
    {
-    "name": "Vahid Halilhodžić",
-    "desc": "Bosnian association football player and manager (born 1952)",
-    "sl": 52
-   },
-   {
-    "name": "Jasmila Žbanić",
-    "desc": "Bosnian film director",
-    "sl": 52
+    "name": "Manucho",
+    "desc": "Angolan association football player",
+    "sl": 32
    }
   ],
   "BWA": [
@@ -581,7 +522,7 @@
    {
     "name": "Amantle Montsho",
     "desc": "Botswana track and field athlete",
-    "sl": 36
+    "sl": 37
    },
    {
     "name": "Nijel Amos",
@@ -589,21 +530,75 @@
     "sl": 33
    },
    {
-    "name": "Isaac Makwala",
-    "desc": "Former Motswana sprinter",
+    "name": "Collen Kebinatshipi",
+    "desc": "Botswana sprinter",
     "sl": 25
    },
    {
-    "name": "Collen Kebinatshipi",
-    "desc": "Botswana sprinter",
-    "sl": 24
+    "name": "Isaac Makwala",
+    "desc": "Former Motswana sprinter",
+    "sl": 25
+   }
+  ],
+  "DZA": [
+   {
+    "name": "Assia Djebar",
+    "desc": "French Algerian writer, translator and film director (1936-2015)",
+    "sl": 63
+   },
+   {
+    "name": "Khaled",
+    "desc": "Algerian musician (born 1960)",
+    "sl": 51
+   },
+   {
+    "name": "Islam Slimani",
+    "desc": "Algerian association football player",
+    "sl": 43
+   },
+   {
+    "name": "Sofia Boutella",
+    "desc": "Algerian actress",
+    "sl": 42
+   },
+   {
+    "name": "Yasmina Khadra",
+    "desc": "Algerian writer (born 1955)",
+    "sl": 41
+   }
+  ],
+  "BRA": [
+   {
+    "name": "Pelé",
+    "desc": "Brazilian footballer (1940–2022)",
+    "sl": 185
+   },
+   {
+    "name": "Neymar",
+    "desc": "Brazilian footballer (born 1992)",
+    "sl": 160
+   },
+   {
+    "name": "Hebe Camargo",
+    "desc": "Brazilian recording artist, television host, actress and singer (1929–2012)",
+    "sl": 151
+   },
+   {
+    "name": "Paulo Coelho",
+    "desc": "Brazilian lyricist and novelist (born 1947)",
+    "sl": 134
+   },
+   {
+    "name": "Ronaldo",
+    "desc": "Brazilian association football player (born 1976)",
+    "sl": 125
    }
   ],
   "BRN": [
    {
     "name": "Omar Ali Saifuddien III of Brunei",
     "desc": "Sultan of Brunei (1914-1986)",
-    "sl": 31
+    "sl": 32
    },
    {
     "name": "Wu Chun",
@@ -611,14 +606,14 @@
     "sl": 24
    },
    {
-    "name": "Queen Saleha of Brunei",
-    "desc": "Queen Consort of Brunei",
+    "name": "Muhammad Jamalul Alam II",
+    "desc": "Sultan of Brunei (1889-1924)",
     "sl": 21
    },
    {
-    "name": "Muhammad Jamalul Alam II",
-    "desc": "Sultan of Brunei (1889-1924)",
-    "sl": 20
+    "name": "Queen Saleha of Brunei",
+    "desc": "Queen Consort of Brunei",
+    "sl": 21
    },
    {
     "name": "Ahmad Tajuddin of Brunei",
@@ -653,31 +648,31 @@
     "sl": 34
    }
   ],
-  "BEL": [
+  "BGR": [
    {
-    "name": "Maurice Maeterlinck",
-    "desc": "Belgian playwright and essayist (1862–1949)",
-    "sl": 132
+    "name": "Elias Canetti",
+    "desc": "Bulgarian-born Swiss and British Jewish modernist novelist, playwright, memoirist, and non-fiction writer (1905–1994)",
+    "sl": 112
    },
    {
-    "name": "Leopold II of Belgium",
-    "desc": "King of the Belgians from 1865 to 1909 (1835–1909)",
-    "sl": 96
+    "name": "Nina Dobrev",
+    "desc": "Bulgarian-Canadian actress",
+    "sl": 84
    },
    {
-    "name": "Jean-Claude Van Damme",
-    "desc": "Belgian actor and martial artist (born 1960)",
-    "sl": 95
+    "name": "Julia Kristeva",
+    "desc": "Bulgarian philosopher, psychoanalyst & academic",
+    "sl": 78
    },
    {
-    "name": "Eden Hazard",
-    "desc": "Belgian footballer (born 1991)",
-    "sl": 93
+    "name": "Hristo Stoichkov",
+    "desc": "Bulgarian footballer and manager (born 1966)",
+    "sl": 71
    },
    {
-    "name": "Kevin De Bruyne",
-    "desc": "Belgian association football player (born 1991)",
-    "sl": 93
+    "name": "Ivan Vazov",
+    "desc": "Bulgarian writer and poet (1850-1921)",
+    "sl": 69
    }
   ],
   "BDI": [
@@ -734,33 +729,6 @@
     "sl": 27
    }
   ],
-  "BGR": [
-   {
-    "name": "Elias Canetti",
-    "desc": "Bulgarian-born Swiss and British Jewish modernist novelist, playwright, memoirist, and non-fiction writer (1905–1994)",
-    "sl": 112
-   },
-   {
-    "name": "Nina Dobrev",
-    "desc": "Bulgarian-Canadian actress",
-    "sl": 84
-   },
-   {
-    "name": "Julia Kristeva",
-    "desc": "Bulgarian philosopher, psychoanalyst & academic",
-    "sl": 77
-   },
-   {
-    "name": "Hristo Stoichkov",
-    "desc": "Bulgarian footballer and manager (born 1966)",
-    "sl": 71
-   },
-   {
-    "name": "Ivan Vazov",
-    "desc": "Bulgarian writer and poet (1850-1921)",
-    "sl": 69
-   }
-  ],
   "KHM": [
    {
     "name": "Norodom Sihamoni",
@@ -786,6 +754,33 @@
     "name": "François Chau",
     "desc": "Cambodian actor",
     "sl": 26
+   }
+  ],
+  "CAN": [
+   {
+    "name": "Justin Bieber",
+    "desc": "Canadian singer-songwriter (born 1994)",
+    "sl": 181
+   },
+   {
+    "name": "Céline Dion",
+    "desc": "French Canadian singer (born 1968)",
+    "sl": 163
+   },
+   {
+    "name": "Avril Lavigne",
+    "desc": "Canadian singer-songwriter (born 1984)",
+    "sl": 138
+   },
+   {
+    "name": "Leonard Cohen",
+    "desc": "Canadian singer, songwriter and poet (1934–2016)",
+    "sl": 131
+   },
+   {
+    "name": "Alice Munro",
+    "desc": "Canadian writer (1931–2024)",
+    "sl": 129
    }
   ],
   "CYM": [
@@ -815,60 +810,6 @@
     "sl": 4
    }
   ],
-  "BRA": [
-   {
-    "name": "Pelé",
-    "desc": "Brazilian footballer (1940–2022)",
-    "sl": 184
-   },
-   {
-    "name": "Neymar",
-    "desc": "Brazilian footballer (born 1992)",
-    "sl": 158
-   },
-   {
-    "name": "Hebe Camargo",
-    "desc": "Brazilian recording artist, television host, actress and singer (1929–2012)",
-    "sl": 151
-   },
-   {
-    "name": "Paulo Coelho",
-    "desc": "Brazilian lyricist and novelist (born 1947)",
-    "sl": 133
-   },
-   {
-    "name": "Ronaldo",
-    "desc": "Brazilian association football player (born 1976)",
-    "sl": 124
-   }
-  ],
-  "CAF": [
-   {
-    "name": "Mapou Yanga-Mbiwa",
-    "desc": "French footballer (born 1989)",
-    "sl": 34
-   },
-   {
-    "name": "Romain Sato",
-    "desc": "Central African Republic basketball player (born 1981)",
-    "sl": 21
-   },
-   {
-    "name": "Foxi Kéthévoama",
-    "desc": "Football player",
-    "sl": 19
-   },
-   {
-    "name": "Habib Habibou",
-    "desc": "Football player",
-    "sl": 17
-   },
-   {
-    "name": "Goduine Koyalipou",
-    "desc": "Central African and French footballer",
-    "sl": 14
-   }
-  ],
   "CMR": [
    {
     "name": "Samuel Eto'o",
@@ -888,7 +829,7 @@
    {
     "name": "Vincent Aboubakar",
     "desc": "Cameroonian association football player",
-    "sl": 54
+    "sl": 55
    },
    {
     "name": "Andrcu Onana",
@@ -918,9 +859,36 @@
     "sl": 16
    },
    {
-    "name": "Issa Serge Coelo",
-    "desc": "Chadian film director",
+    "name": "Marius Mouandilmadji",
+    "desc": "Chadian association football player",
     "sl": 15
+   }
+  ],
+  "CAF": [
+   {
+    "name": "Mapou Yanga-Mbiwa",
+    "desc": "French footballer (born 1989)",
+    "sl": 34
+   },
+   {
+    "name": "Romain Sato",
+    "desc": "Central African Republic basketball player (born 1981)",
+    "sl": 21
+   },
+   {
+    "name": "Foxi Kéthévoama",
+    "desc": "Football player",
+    "sl": 19
+   },
+   {
+    "name": "Habib Habibou",
+    "desc": "Football player",
+    "sl": 17
+   },
+   {
+    "name": "Goduine Koyalipou",
+    "desc": "Central African and French footballer",
+    "sl": 14
    }
   ],
   "CHL": [
@@ -945,36 +913,9 @@
     "sl": 62
    },
    {
-    "name": "Alejandro Jodorowsky",
-    "desc": "Chilean-French filmmaker and comics writer",
-    "sl": 59
-   }
-  ],
-  "COL": [
-   {
-    "name": "Shakira",
-    "desc": "Colombian singer-songwriter (born 1977)",
-    "sl": 236
-   },
-   {
-    "name": "Gabriel García Márquez",
-    "desc": "Colombian writer and Nobel laureate (1927–2014)",
-    "sl": 208
-   },
-   {
-    "name": "Rafael Orozco Maestre",
-    "desc": "Colombian singer (1954-1992)",
-    "sl": 166
-   },
-   {
-    "name": "James Rodríguez",
-    "desc": "Colombian association football player",
-    "sl": 91
-   },
-   {
-    "name": "Sofía Vergara",
-    "desc": "Colombian-American actress and model (born 1972)",
-    "sl": 78
+    "name": "Víctor Jara",
+    "desc": "Chilean teacher, theatre director, poet, singer-songwriter, and political activist (1932-1973)",
+    "sl": 60
    }
   ],
   "CHN": [
@@ -996,12 +937,39 @@
    {
     "name": "Mo Yan",
     "desc": "Chinese novelist and screenwriter",
-    "sl": 110
+    "sl": 111
    },
    {
     "name": "Gao Xingjian",
     "desc": "Chinese novelist and playwright (1940- )",
-    "sl": 105
+    "sl": 106
+   }
+  ],
+  "BIH": [
+   {
+    "name": "Edin Džeko",
+    "desc": "Bosnian association football player",
+    "sl": 69
+   },
+   {
+    "name": "Miralem Pjanić",
+    "desc": "Bosnian association football player",
+    "sl": 57
+   },
+   {
+    "name": "Ivica Osim",
+    "desc": "Bosnian association football player and manager (1941–2022)",
+    "sl": 55
+   },
+   {
+    "name": "Jasmila Žbanić",
+    "desc": "Bosnian film director",
+    "sl": 52
+   },
+   {
+    "name": "Vahid Halilhodžić",
+    "desc": "Bosnian association football player and manager (born 1952)",
+    "sl": 52
    }
   ],
   "CRI": [
@@ -1031,31 +999,85 @@
     "sl": 43
    }
   ],
-  "CUB": [
+  "COM": [
    {
-    "name": "José Raúl Capablanca",
-    "desc": "Cuban chess player (1888-1942)",
-    "sl": 89
+    "name": "Djoumbé Fatima",
+    "desc": "Monarch (sultan/queen regnant) and regent of Mohéli (Mwali)",
+    "sl": 14
    },
    {
-    "name": "Camila Cabello",
-    "desc": "Cuban-Mexican-American singer",
-    "sl": 81
+    "name": "Samir Bertin d'Avesnes",
+    "desc": "French footballer",
+    "sl": 12
    },
    {
-    "name": "Gloria Estefan",
-    "desc": "Cuban-American singer (born 1957)",
-    "sl": 73
+    "name": "Abdallah Ali Mohamed",
+    "desc": "French association football player",
+    "sl": 11
    },
    {
-    "name": "Ana de Armas",
-    "desc": "Cuban-Spanish actress and model (born 1988)",
-    "sl": 67
+    "name": "Nawal",
+    "desc": "Comorian musician",
+    "sl": 10
    },
    {
-    "name": "Andy Garcia",
-    "desc": "American actor and director (born 1956)",
-    "sl": 65
+    "name": "Ibroihim Djoudja",
+    "desc": "Comorian association football player",
+    "sl": 9
+   }
+  ],
+  "COL": [
+   {
+    "name": "Shakira",
+    "desc": "Colombian singer-songwriter (born 1977)",
+    "sl": 240
+   },
+   {
+    "name": "Gabriel García Márquez",
+    "desc": "Colombian writer and Nobel laureate (1927–2014)",
+    "sl": 210
+   },
+   {
+    "name": "Rafael Orozco Maestre",
+    "desc": "Colombian singer (1954-1992)",
+    "sl": 166
+   },
+   {
+    "name": "James Rodríguez",
+    "desc": "Colombian association football player",
+    "sl": 91
+   },
+   {
+    "name": "Sofía Vergara",
+    "desc": "Colombian-American actress and model (born 1972)",
+    "sl": 79
+   }
+  ],
+  "HRV": [
+   {
+    "name": "Luka Modrić",
+    "desc": "Croatian footballer (born 1985)",
+    "sl": 113
+   },
+   {
+    "name": "Mario Mandžukić",
+    "desc": "Croatian association football player",
+    "sl": 76
+   },
+   {
+    "name": "Ivan Perišić",
+    "desc": "Croatian footballer (born 1989)",
+    "sl": 72
+   },
+   {
+    "name": "Nina Badrić",
+    "desc": "Croatian singer",
+    "sl": 66
+   },
+   {
+    "name": "Davor Šuker",
+    "desc": "Croatian footballer",
+    "sl": 66
    }
   ],
   "CYP": [
@@ -1067,7 +1089,7 @@
    {
     "name": "Christopher A. Pissarides",
     "desc": "British-Cypriot economist",
-    "sl": 50
+    "sl": 51
    },
    {
     "name": "Marcos Baghdatis",
@@ -1085,85 +1107,31 @@
     "sl": 39
    }
   ],
-  "CAN": [
+  "CUB": [
    {
-    "name": "Justin Bieber",
-    "desc": "Canadian singer-songwriter (born 1994)",
-    "sl": 181
+    "name": "José Raúl Capablanca",
+    "desc": "Cuban chess player (1888-1942)",
+    "sl": 89
    },
    {
-    "name": "Céline Dion",
-    "desc": "French Canadian singer (born 1968)",
-    "sl": 162
+    "name": "Camila Cabello",
+    "desc": "Cuban-American singer-songwriter (born 1997)",
+    "sl": 81
    },
    {
-    "name": "Avril Lavigne",
-    "desc": "Canadian singer-songwriter (born 1984)",
-    "sl": 138
+    "name": "Gloria Estefan",
+    "desc": "Cuban-American singer (born 1957)",
+    "sl": 74
    },
    {
-    "name": "Leonard Cohen",
-    "desc": "Canadian singer, songwriter and poet (1934–2016)",
-    "sl": 131
+    "name": "Ana de Armas",
+    "desc": "Cuban-Spanish actress and model (born 1988)",
+    "sl": 67
    },
    {
-    "name": "Alice Munro",
-    "desc": "Canadian writer (1931–2024)",
-    "sl": 128
-   }
-  ],
-  "DJI": [
-   {
-    "name": "Hussein Ahmed Salah",
-    "desc": "Long-distance runner from Djibouti",
-    "sl": 25
-   },
-   {
-    "name": "Abdourahman Waberi",
-    "desc": "Djiboutian writer",
-    "sl": 24
-   },
-   {
-    "name": "Ayanleh Souleiman",
-    "desc": "Djiboutian middle distance runner",
-    "sl": 19
-   },
-   {
-    "name": "Lula Ali Ismail",
-    "desc": "Djibouti-Canadian filmmaker (* 1978)",
-    "sl": 14
-   },
-   {
-    "name": "Mumin Gala",
-    "desc": "Djiboutian athlete",
-    "sl": 12
-   }
-  ],
-  "HRV": [
-   {
-    "name": "Luka Modrić",
-    "desc": "Croatian footballer (born 1985)",
-    "sl": 113
-   },
-   {
-    "name": "Mario Mandžukić",
-    "desc": "Croatian association football player (born 1986)",
-    "sl": 76
-   },
-   {
-    "name": "Ivan Perišić",
-    "desc": "Croatian footballer (born 1989)",
-    "sl": 72
-   },
-   {
-    "name": "Nina Badrić",
-    "desc": "Croatian singer",
-    "sl": 66
-   },
-   {
-    "name": "Davor Šuker",
-    "desc": "Croatian footballer",
-    "sl": 66
+    "name": "Andy Garcia",
+    "desc": "American actor and director (born 1956)",
+    "sl": 65
    }
   ],
   "CZE": [
@@ -1191,6 +1159,60 @@
     "name": "Pavel Nedvěd",
     "desc": "Czech association football player",
     "sl": 65
+   }
+  ],
+  "DJI": [
+   {
+    "name": "Hussein Ahmed Salah",
+    "desc": "Long-distance runner from Djibouti",
+    "sl": 25
+   },
+   {
+    "name": "Abdourahman Waberi",
+    "desc": "Djiboutian writer",
+    "sl": 24
+   },
+   {
+    "name": "Ayanleh Souleiman",
+    "desc": "Djiboutian middle distance runner",
+    "sl": 20
+   },
+   {
+    "name": "Lula Ali Ismail",
+    "desc": "Djibouti-Canadian filmmaker (* 1978)",
+    "sl": 14
+   },
+   {
+    "name": "Mumin Gala",
+    "desc": "Djiboutian athlete",
+    "sl": 12
+   }
+  ],
+  "DMA": [
+   {
+    "name": "Jean Rhys",
+    "desc": "British novelist (1890–1979)",
+    "sl": 45
+   },
+   {
+    "name": "Henry Wilcoxon",
+    "desc": "Actor of British West Indian origin (1905–1984)",
+    "sl": 19
+   },
+   {
+    "name": "Manjrekar James",
+    "desc": "Canadian association football player",
+    "sl": 17
+   },
+   {
+    "name": "Garth Joseph",
+    "desc": "Dominica basketball player",
+    "sl": 11
+   },
+   {
+    "name": "Julian Wade",
+    "desc": "Dominican footballer",
+    "sl": 10
    }
   ],
   "DOM": [
@@ -1247,31 +1269,31 @@
     "sl": 37
    }
   ],
-  "EGY": [
+  "ATG": [
    {
-    "name": "Naguib Mahfouz",
-    "desc": "Egyptian writer (1911–2006)",
-    "sl": 172
+    "name": "Daniel Bailey",
+    "desc": "Antiguan sprint athlete",
+    "sl": 25
    },
    {
-    "name": "Umm Kulthum",
-    "desc": "Egyptian singer and actress (1886–1975)",
-    "sl": 110
+    "name": "Brendan Christian",
+    "desc": "Antigua and Barbuda sprinter",
+    "sl": 21
    },
    {
-    "name": "Mohamed Salah",
-    "desc": "Egyptian association football player (born 1992)",
-    "sl": 105
+    "name": "Cejhae Greene",
+    "desc": "Antiguan sprint athlete",
+    "sl": 15
    },
    {
-    "name": "Omar Sharif",
-    "desc": "Egyptian actor (1932–2015)",
-    "sl": 89
+    "name": "Sonia Williams",
+    "desc": "Antigua and Barbuda sprinter",
+    "sl": 14
    },
    {
-    "name": "Ahmed Zewail",
-    "desc": "Egyptian chemist",
-    "sl": 76
+    "name": "Joella Lloyd",
+    "desc": "Antiguan athlete",
+    "sl": 11
    }
   ],
   "ECU": [
@@ -1301,85 +1323,31 @@
     "sl": 45
    }
   ],
-  "GNQ": [
+  "EGY": [
    {
-    "name": "Eric Moussambani Malonga",
-    "desc": "Equatoguinean swimmer",
-    "sl": 29
+    "name": "Naguib Mahfouz",
+    "desc": "Egyptian writer (1911–2006)",
+    "sl": 174
    },
    {
-    "name": "Genoveva Añonman",
-    "desc": "Equatorial Guinean association football player and manager",
-    "sl": 19
+    "name": "Umm Kulthum",
+    "desc": "Egyptian singer and actress (1886–1975)",
+    "sl": 110
    },
    {
-    "name": "Jesús Owono",
-    "desc": "Equatorial Guinean association football player (born 2001)",
-    "sl": 17
+    "name": "Mohamed Salah",
+    "desc": "Egyptian association football player (born 1992)",
+    "sl": 106
    },
    {
-    "name": "Basilio Ndong",
-    "desc": "Equatorial Guinean association football player",
-    "sl": 16
+    "name": "Ayman al-Zawahiri",
+    "desc": "Former al-Qaeda leader (1951–2022), Sunni Muslim jurist and theologian, and surgeon",
+    "sl": 96
    },
    {
-    "name": "María Nsue Angüe",
-    "desc": "Equatorial Guinean writer",
-    "sl": 16
-   }
-  ],
-  "DMA": [
-   {
-    "name": "Jean Rhys",
-    "desc": "British novelist (1890–1979)",
-    "sl": 45
-   },
-   {
-    "name": "Henry Wilcoxon",
-    "desc": "Actor of British West Indian origin (1905–1984)",
-    "sl": 19
-   },
-   {
-    "name": "Manjrekar James",
-    "desc": "Canadian association football player",
-    "sl": 17
-   },
-   {
-    "name": "Garth Joseph",
-    "desc": "Dominica basketball player",
-    "sl": 11
-   },
-   {
-    "name": "Julian Wade",
-    "desc": "Dominican footballer",
-    "sl": 10
-   }
-  ],
-  "SLV": [
-   {
-    "name": "Óscar Romero",
-    "desc": "Salvadoran Catholic archbishop and saint (1917–1980)",
-    "sl": 61
-   },
-   {
-    "name": "Jaime Rodríguez Jiménez",
-    "desc": "Salvadoran footballer",
-    "sl": 47
-   },
-   {
-    "name": "Mágico González",
-    "desc": "Salvadoran footballer",
-    "sl": 24
-   },
-   {
-    "name": "Marcelo Arévalo",
-    "desc": "Salvadorian tennis player (born 1990)",
-    "sl": 24
-   },
-   {
-    "name": "Prudencia Ayala",
-    "desc": "Salvadoran author and social activist (1885–1936)",
-    "sl": 24
+    "name": "Omar Sharif",
+    "desc": "Egyptian actor (1932–2015)",
+    "sl": 90
    }
   ],
   "ERI": [
@@ -1409,6 +1377,33 @@
     "sl": 20
    }
   ],
+  "SLV": [
+   {
+    "name": "Óscar Romero",
+    "desc": "Salvadoran Catholic archbishop and saint (1917–1980)",
+    "sl": 61
+   },
+   {
+    "name": "Jaime Rodríguez Jiménez",
+    "desc": "Salvadoran footballer",
+    "sl": 47
+   },
+   {
+    "name": "Mágico González",
+    "desc": "Salvadoran footballer",
+    "sl": 24
+   },
+   {
+    "name": "Prudencia Ayala",
+    "desc": "Salvadoran author and social activist (1885–1936)",
+    "sl": 24
+   },
+   {
+    "name": "Marcelo Arévalo",
+    "desc": "Salvadorian tennis player (born 1990)",
+    "sl": 24
+   }
+  ],
   "SWZ": [
    {
     "name": "Mswati III",
@@ -1422,7 +1417,7 @@
    },
    {
     "name": "Richard E. Grant",
-    "desc": "British-Swazi actor",
+    "desc": "British actor",
     "sl": 41
    },
    {
@@ -1431,16 +1426,9 @@
     "sl": 29
    },
    {
-    "name": "Amanda du-Pont",
-    "desc": "Swazi actor",
+    "name": "Patricia McFadden",
+    "desc": "African feminist and writer",
     "sl": 17
-   }
-  ],
-  "FRO": [
-   {
-    "name": "Poul Kallsberg",
-    "desc": "Faroese footballer (born 2003)",
-    "sl": 4
    }
   ],
   "ETH": [
@@ -1450,7 +1438,7 @@
     "sl": 64
    },
    {
-    "name": "Menilek II",
+    "name": "Menelik II of Ethiopia",
     "desc": "Emperor of Ethiopia and King of Shewa (1844-1913)",
     "sl": 56
    },
@@ -1467,6 +1455,40 @@
    {
     "name": "Sifan Hassan",
     "desc": "Ethiopian-born Dutch middle- and long-distance runner",
+    "sl": 49
+   }
+  ],
+  "FRO": [
+   {
+    "name": "Poul Kallsberg",
+    "desc": "Faroese footballer (born 2003)",
+    "sl": 4
+   }
+  ],
+  "EST": [
+   {
+    "name": "Arvo Pärt",
+    "desc": "Estonian composer (born 1935)",
+    "sl": 70
+   },
+   {
+    "name": "Birgit Sarrap",
+    "desc": "Estonian singer (born 1988)",
+    "sl": 64
+   },
+   {
+    "name": "Paul Keres",
+    "desc": "Estonian chess player and sportsperson (1916–1975)",
+    "sl": 57
+   },
+   {
+    "name": "Marie Under",
+    "desc": "Estonian poet (1883-1980)",
+    "sl": 51
+   },
+   {
+    "name": "Betti Alver",
+    "desc": "Estonian novelist and poet (1906-1989)",
     "sl": 49
    }
   ],
@@ -1497,87 +1519,6 @@
     "sl": 14
    }
   ],
-  "FIN": [
-   {
-    "name": "Linus Torvalds",
-    "desc": "Finnish software engineer (born 1969)",
-    "sl": 153
-   },
-   {
-    "name": "Jean Sibelius",
-    "desc": "Finnish composer (1865–1957)",
-    "sl": 105
-   },
-   {
-    "name": "Alvar Aalto",
-    "desc": "Finnish architect and designer (1898–1976)",
-    "sl": 97
-   },
-   {
-    "name": "Tove Jansson",
-    "desc": "Finnish children's writer and illustrator (1914–2001)",
-    "sl": 85
-   },
-   {
-    "name": "Frans Eemil Sillanpää",
-    "desc": "Finnish writer (1888–1964)",
-    "sl": 85
-   }
-  ],
-  "EST": [
-   {
-    "name": "Arvo Pärt",
-    "desc": "Estonian composer (born 1935)",
-    "sl": 69
-   },
-   {
-    "name": "Birgit Sarrap",
-    "desc": "Estonian singer (born 1988)",
-    "sl": 64
-   },
-   {
-    "name": "Paul Keres",
-    "desc": "Estonian chess player and sportsperson (1916–1975)",
-    "sl": 57
-   },
-   {
-    "name": "Marie Under",
-    "desc": "Estonian poet (1883-1980)",
-    "sl": 51
-   },
-   {
-    "name": "Betti Alver",
-    "desc": "Estonian novelist and poet (1906-1989)",
-    "sl": 49
-   }
-  ],
-  "FRA": [
-   {
-    "name": "René Descartes",
-    "desc": "French philosopher, mathematician, and scientist (1596–1650)",
-    "sl": 254
-   },
-   {
-    "name": "Louis Pasteur",
-    "desc": "French chemist and microbiologist (1822-1895)",
-    "sl": 213
-   },
-   {
-    "name": "Jean-Paul Sartre",
-    "desc": "French existentialist philosopher (1905–1980)",
-    "sl": 203
-   },
-   {
-    "name": "Sarah Bernhardt",
-    "desc": "French stage actress, painter and sculptor (1844–1923)",
-    "sl": 195
-   },
-   {
-    "name": "Marcel Proust",
-    "desc": "French novelist, critic and essayist (1871–1922)",
-    "sl": 191
-   }
-  ],
   "GAB": [
    {
     "name": "Mario Lemina",
@@ -1603,6 +1544,33 @@
     "name": "Guélor Kanga",
     "desc": "Gabonese footballer",
     "sl": 25
+   }
+  ],
+  "FIN": [
+   {
+    "name": "Linus Torvalds",
+    "desc": "Finnish software engineer (born 1969)",
+    "sl": 155
+   },
+   {
+    "name": "Jean Sibelius",
+    "desc": "Finnish composer (1865–1957)",
+    "sl": 105
+   },
+   {
+    "name": "Alvar Aalto",
+    "desc": "Finnish architect and designer (1898–1976)",
+    "sl": 97
+   },
+   {
+    "name": "Tove Jansson",
+    "desc": "Finnish children's writer and illustrator (1914–2001)",
+    "sl": 85
+   },
+   {
+    "name": "Frans Eemil Sillanpää",
+    "desc": "Finnish writer (1888–1964)",
+    "sl": 85
    }
   ],
   "GEO": [
@@ -1646,7 +1614,7 @@
    {
     "name": "Asamoah Gyan",
     "desc": "Ghanaian footballer (born 1985)",
-    "sl": 62
+    "sl": 63
    },
    {
     "name": "Sulley Muntari",
@@ -1683,34 +1651,7 @@
    {
     "name": "Nana Mouskouri",
     "desc": "Greek singer (born 1934)",
-    "sl": 72
-   }
-  ],
-  "COM": [
-   {
-    "name": "Djoumbé Fatima",
-    "desc": "Monarch (sultan/queen regnant) and regent of Mohéli (Mwali)",
-    "sl": 14
-   },
-   {
-    "name": "Samir Bertin d'Avesnes",
-    "desc": "French footballer",
-    "sl": 12
-   },
-   {
-    "name": "Abdallah Ali Mohamed",
-    "desc": "French association football player",
-    "sl": 11
-   },
-   {
-    "name": "Nawal",
-    "desc": "Comorian musician",
-    "sl": 10
-   },
-   {
-    "name": "Ibroihim Djoudja",
-    "desc": "Comorian association football player",
-    "sl": 9
+    "sl": 73
    }
   ],
   "GRD": [
@@ -1740,28 +1681,6 @@
     "sl": 11
    }
   ],
-  "GNB": [
-   {
-    "name": "Ansu Fati",
-    "desc": "Bisau-Guinean association football player",
-    "sl": 66
-   },
-   {
-    "name": "Éder",
-    "desc": "Portuguese footballer",
-    "sl": 44
-   },
-   {
-    "name": "Bruma",
-    "desc": "Portuguese association football player",
-    "sl": 33
-   },
-   {
-    "name": "Mama Samba Baldé",
-    "desc": "Guinea-Bissauan footballer",
-    "sl": 21
-   }
-  ],
   "GTM": [
    {
     "name": "Oscar Isaac",
@@ -1784,11 +1703,60 @@
     "sl": 21
    }
   ],
+  "FRA": [
+   {
+    "name": "René Descartes",
+    "desc": "French philosopher, mathematician, and scientist (1596–1650)",
+    "sl": 257
+   },
+   {
+    "name": "Louis Pasteur",
+    "desc": "French chemist and microbiologist (1822–1895)",
+    "sl": 216
+   },
+   {
+    "name": "Jean-Paul Sartre",
+    "desc": "French existentialist philosopher (1905–1980)",
+    "sl": 204
+   },
+   {
+    "name": "Sarah Bernhardt",
+    "desc": "French stage actress, painter and sculptor (1844–1923)",
+    "sl": 195
+   },
+   {
+    "name": "Marcel Proust",
+    "desc": "French novelist, critic and essayist (1871–1922)",
+    "sl": 194
+   }
+  ],
+  "GNB": [
+   {
+    "name": "Ansu Fati",
+    "desc": "Bisau-Guinean association football player",
+    "sl": 66
+   },
+   {
+    "name": "Éder",
+    "desc": "Portuguese footballer",
+    "sl": 44
+   },
+   {
+    "name": "Bruma",
+    "desc": "Portuguese association football player",
+    "sl": 33
+   },
+   {
+    "name": "Mama Samba Baldé",
+    "desc": "Guinea-Bissauan footballer",
+    "sl": 21
+   }
+  ],
   "GIN": [
    {
     "name": "Naby Keïta",
     "desc": "Guinean association football player",
-    "sl": 47
+    "sl": 48
    },
    {
     "name": "Mory Kanté",
@@ -1809,33 +1777,6 @@
     "name": "Pascal Feindouno",
     "desc": "Guinean footballer",
     "sl": 28
-   }
-  ],
-  "HTI": [
-   {
-    "name": "Edwidge Danticat",
-    "desc": "Novelist, short story writer, memoirist",
-    "sl": 31
-   },
-   {
-    "name": "Garcelle Beauvais",
-    "desc": "Haitian-American actress",
-    "sl": 28
-   },
-   {
-    "name": "Bruny Surin",
-    "desc": "Canadian track and field athlete",
-    "sl": 27
-   },
-   {
-    "name": "Dany Laferrière",
-    "desc": "Haitian Canadian novelist, screenwriter and journalist (born 1953)",
-    "sl": 26
-   },
-   {
-    "name": "Samuel Dalembert",
-    "desc": "Haitian-Canadian basketball player",
-    "sl": 26
    }
   ],
   "GUY": [
@@ -1863,6 +1804,33 @@
     "name": "Michael Anthony",
     "desc": "Guyana boxer",
     "sl": 17
+   }
+  ],
+  "HTI": [
+   {
+    "name": "Edwidge Danticat",
+    "desc": "Novelist, short story writer, memoirist",
+    "sl": 33
+   },
+   {
+    "name": "Garcelle Beauvais",
+    "desc": "Haitian-American actress",
+    "sl": 28
+   },
+   {
+    "name": "Bruny Surin",
+    "desc": "Canadian track and field athlete",
+    "sl": 27
+   },
+   {
+    "name": "Dany Laferrière",
+    "desc": "Haitian Canadian novelist, screenwriter and journalist (born 1953)",
+    "sl": 26
+   },
+   {
+    "name": "Samuel Dalembert",
+    "desc": "Haitian-Canadian basketball player",
+    "sl": 26
    }
   ],
   "HND": [
@@ -1931,6 +1899,11 @@
     "sl": 104
    },
    {
+    "name": "Theodor Herzl",
+    "desc": "Austro-Hungarian journalist, writer, and father of modern political Zionism (1860–1904)",
+    "sl": 104
+   },
+   {
     "name": "Eugene Paul Wigner",
     "desc": "Hungarian-American physicist and mathematician (1902–1995)",
     "sl": 98
@@ -1939,11 +1912,6 @@
     "name": "Ferenc Puskás",
     "desc": "Hungarian association football player (1927–2006)",
     "sl": 94
-   },
-   {
-    "name": "Dennis Gabor",
-    "desc": "Nobel Prize-winning physicist and inventor of holography",
-    "sl": 88
    }
   ],
   "IND": [
@@ -1955,7 +1923,7 @@
    {
     "name": "Satyajit Ray",
     "desc": "Indian filmmaker and writer (1921–1992)",
-    "sl": 144
+    "sl": 146
    },
    {
     "name": "Shah Rukh Khan",
@@ -1970,7 +1938,61 @@
    {
     "name": "Amitabh Bachchan",
     "desc": "Indian film actor (born 1942)",
-    "sl": 126
+    "sl": 127
+   }
+  ],
+  "IRN": [
+   {
+    "name": "Shirin Ebadi",
+    "desc": "Iranian lawyer, human rights activist, and Nobel Peace Prize recipient",
+    "sl": 114
+   },
+   {
+    "name": "Maryam Mirzakhani",
+    "desc": "Iranian mathematician (1977–2017)",
+    "sl": 98
+   },
+   {
+    "name": "Abbas Kiarostami",
+    "desc": "Iranian film director, screenwriter, photographer and film producer (1940-2016)",
+    "sl": 73
+   },
+   {
+    "name": "Marjane Satrapi",
+    "desc": "Iranian-French graphic novelist, cartoonist, illustrator, film director, and children's book author (1969–2026)",
+    "sl": 68
+   },
+   {
+    "name": "Farah Pahlavi",
+    "desc": "Queen/empress consort of Iran from 1959 to 1979",
+    "sl": 65
+   }
+  ],
+  "DEU": [
+   {
+    "name": "Albert Einstein",
+    "desc": "German-born theoretical physicist (1879–1955)",
+    "sl": 323
+   },
+   {
+    "name": "Hermann Hesse",
+    "desc": "Nobel Prize winning German-Swiss poet, novelist and painter (1877–1962)",
+    "sl": 164
+   },
+   {
+    "name": "Johannes Brahms",
+    "desc": "German composer (1833–1897)",
+    "sl": 163
+   },
+   {
+    "name": "Martin Heidegger",
+    "desc": "German philosopher (1889–1976)",
+    "sl": 150
+   },
+   {
+    "name": "Wilhelm II",
+    "desc": "As King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
+    "sl": 130
    }
   ],
   "IRQ": [
@@ -1982,7 +2004,7 @@
    {
     "name": "Zaha Hadid",
     "desc": "Iraqi British architect, designer and painter (1950–2016)",
-    "sl": 96
+    "sl": 98
    },
    {
     "name": "Aymen Hussein",
@@ -1995,48 +2017,48 @@
     "sl": 36
    },
    {
-    "name": "Younis Mahmoud",
-    "desc": "Iraqi footballer",
-    "sl": 31
+    "name": "Ahmad Radhi",
+    "desc": "Iraqi footballer (1964-2020)",
+    "sl": 32
    }
   ],
-  "IRN": [
+  "IDN": [
    {
-    "name": "Shirin Ebadi",
-    "desc": "Iranian lawyer, human rights activist, and Nobel Peace Prize recipient",
-    "sl": 113
+    "name": "Anggun",
+    "desc": "Indonesian-born French singer-songwriter and television personality",
+    "sl": 151
    },
    {
-    "name": "Maryam Mirzakhani",
-    "desc": "Iranian mathematician (1977–2017)",
-    "sl": 97
+    "name": "Agnez Mo",
+    "desc": "Indonesian singer and actress",
+    "sl": 149
    },
    {
-    "name": "Abbas Kiarostami",
-    "desc": "Iranian film director, screenwriter, photographer and film producer (1940-2016)",
-    "sl": 73
+    "name": "Hary Gunarto",
+    "desc": "Japanese scientist",
+    "sl": 56
    },
    {
-    "name": "Marjane Satrapi",
-    "desc": "Iranian-French graphic novelist, cartoonist, illustrator, film director, and children's book author (1969–2026)",
-    "sl": 67
+    "name": "Pramoedya Ananta Toer",
+    "desc": "Indonesian writer (1925–2006)",
+    "sl": 48
    },
    {
-    "name": "Farah Pahlavi",
-    "desc": "Queen/empress consort of Iran from 1959 to 1979",
-    "sl": 64
+    "name": "Laura Gemser",
+    "desc": "Dutch-based actress of Indonesian descent",
+    "sl": 37
    }
   ],
   "IRL": [
    {
     "name": "Oscar Wilde",
     "desc": "Irish poet, playwright, and aesthete (1854-1900)",
-    "sl": 224
+    "sl": 225
    },
    {
     "name": "James Joyce",
     "desc": "Irish novelist and poet (1882–1941)",
-    "sl": 209
+    "sl": 210
    },
    {
     "name": "George Bernard Shaw",
@@ -2054,64 +2076,10 @@
     "sl": 114
    }
   ],
-  "ISR": [
-   {
-    "name": "Natalie Portman",
-    "desc": "Israeli-American actress (born 1981)",
-    "sl": 138
-   },
-   {
-    "name": "Gal Gadot",
-    "desc": "Israeli actress, and model; Miss Israel 2004 (born 1985)",
-    "sl": 94
-   },
-   {
-    "name": "Ada Yonath",
-    "desc": "Israeli structural biologist and Nobel laureate (1939–2026)",
-    "sl": 90
-   },
-   {
-    "name": "Ghil'ad Zuckermann",
-    "desc": "Linguist, language revivalist, professor, author, hyperpolyglot",
-    "sl": 88
-   },
-   {
-    "name": "Yuval Noah Harari",
-    "desc": "Israeli historian and author of popular science bestsellers",
-    "sl": 88
-   }
-  ],
-  "IDN": [
-   {
-    "name": "Anggun",
-    "desc": "Indonesian-born French singer-songwriter and television personality",
-    "sl": 150
-   },
-   {
-    "name": "Agnez Mo",
-    "desc": "Indonesian singer and actress",
-    "sl": 149
-   },
-   {
-    "name": "Hary Gunarto",
-    "desc": "Japanese scientist",
-    "sl": 55
-   },
-   {
-    "name": "Pramoedya Ananta Toer",
-    "desc": "Indonesian writer (1925–2006)",
-    "sl": 46
-   },
-   {
-    "name": "Laura Gemser",
-    "desc": "Dutch-based actress of Indonesian descent",
-    "sl": 36
-   }
-  ],
   "IMN": [
    {
     "name": "Samantha Barks",
-    "desc": "British actress",
+    "desc": "Manx actress",
     "sl": 35
    },
    {
@@ -2133,6 +2101,33 @@
     "name": "Josephine Kermode",
     "desc": "Manx poet and playwright",
     "sl": 7
+   }
+  ],
+  "GNQ": [
+   {
+    "name": "Eric Moussambani Malonga",
+    "desc": "Equatoguinean swimmer",
+    "sl": 29
+   },
+   {
+    "name": "Jesús Owono",
+    "desc": "Equatorial Guinean association football player (born 2001) xdfgg",
+    "sl": 24
+   },
+   {
+    "name": "Genoveva Añonman",
+    "desc": "Equatorial Guinean association football player and manager",
+    "sl": 19
+   },
+   {
+    "name": "Basilio Ndong",
+    "desc": "Equatorial Guinean association football player",
+    "sl": 16
+   },
+   {
+    "name": "María Nsue Angüe",
+    "desc": "Equatorial Guinean writer",
+    "sl": 16
    }
   ],
   "CIV": [
@@ -2162,21 +2157,43 @@
     "sl": 53
    }
   ],
+  "ISR": [
+   {
+    "name": "Natalie Portman",
+    "desc": "Israeli-American actress (born 1981)",
+    "sl": 139
+   },
+   {
+    "name": "Gal Gadot",
+    "desc": "Israeli actress, and model; Miss Israel 2004 (born 1985)",
+    "sl": 95
+   },
+   {
+    "name": "Ada Yonath",
+    "desc": "Israeli structural biologist and Nobel laureate (1939–2026)",
+    "sl": 91
+   },
+   {
+    "name": "Ghil'ad Zuckermann",
+    "desc": "Linguist, language revivalist, professor, author, hyperpolyglot",
+    "sl": 88
+   },
+   {
+    "name": "Yuval Noah Harari",
+    "desc": "Israeli historian and author of popular science bestsellers",
+    "sl": 88
+   }
+  ],
   "JAM": [
    {
     "name": "Bob Marley",
     "desc": "Jamaican reggae musician (1945–1981)",
-    "sl": 165
-   },
-   {
-    "name": "Usain Bolt",
-    "desc": "Jamaican sprinter",
-    "sl": 137
+    "sl": 166
    },
    {
     "name": "Shelly-Ann Fraser-Pryce",
     "desc": "Jamaican track and field sprinter",
-    "sl": 61
+    "sl": 62
    },
    {
     "name": "Sean Paul",
@@ -2187,6 +2204,11 @@
     "name": "Asafa Powell",
     "desc": "Jamaican sprinter",
     "sl": 54
+   },
+   {
+    "name": "Grace Jones",
+    "desc": "Jamaican singer, model and actress",
+    "sl": 52
    }
   ],
   "JOR": [
@@ -2230,7 +2252,7 @@
    {
     "name": "Timur Bekmambetov",
     "desc": "Russian film director",
-    "sl": 40
+    "sl": 41
    },
    {
     "name": "Olga Rypakova",
@@ -2238,36 +2260,9 @@
     "sl": 39
    },
    {
-    "name": "Talgat Musabayev",
-    "desc": "Kazakh cosmonaut (1951–2025)",
-    "sl": 36
-   }
-  ],
-  "ITA": [
-   {
-    "name": "Enrico Fermi",
-    "desc": "Italian–American physicist (1901–1954)",
-    "sl": 172
-   },
-   {
-    "name": "Federico Fellini",
-    "desc": "Italian filmmaker (1920–1993)",
-    "sl": 163
-   },
-   {
-    "name": "Umberto Eco",
-    "desc": "Italian semiotician, essayist, philosopher, literary critic, and novelist (1932–2016)",
-    "sl": 151
-   },
-   {
-    "name": "Sophia Loren",
-    "desc": "Italian actress (born 1934)",
-    "sl": 133
-   },
-   {
-    "name": "Francesco Totti",
-    "desc": "Italian association football player",
-    "sl": 126
+    "name": "Gennady Golovkin",
+    "desc": "Kazakhstani boxer",
+    "sl": 37
    }
   ],
   "KEN": [
@@ -2297,6 +2292,33 @@
     "sl": 53
    }
   ],
+  "KIR": [
+   {
+    "name": "Kaitinano Mwemweata",
+    "desc": "Kiribati athlete",
+    "sl": 11
+   },
+   {
+    "name": "Nooa Takooa",
+    "desc": "Sprinter",
+    "sl": 9
+   },
+   {
+    "name": "Lataisi Mwea",
+    "desc": "Kiribati athlete",
+    "sl": 7
+   },
+   {
+    "name": "Nabaruru Batiri",
+    "desc": "Kiribati footballer",
+    "sl": 7
+   },
+   {
+    "name": "Rabangaki Nawai",
+    "desc": "Kiribati sprinter",
+    "sl": 6
+   }
+  ],
   "KWT": [
    {
     "name": "Roony Bardghji",
@@ -2311,7 +2333,7 @@
    {
     "name": "Bader Al-Mutawa",
     "desc": "Kuwaiti footballer",
-    "sl": 25
+    "sl": 26
    },
    {
     "name": "Bashar Abdullah",
@@ -2324,31 +2346,31 @@
     "sl": 20
    }
   ],
-  "KIR": [
+  "KGZ": [
    {
-    "name": "Kaitinano Mwemweata",
-    "desc": "Kiribati athlete",
-    "sl": 11
+    "name": "Chingiz Aĭtmatov",
+    "desc": "Soviet and Kyrgyz author (1928–2008)",
+    "sl": 101
    },
    {
-    "name": "Nooa Takooa",
-    "desc": "Sprinter",
-    "sl": 9
+    "name": "Aisuluu Tynybekova",
+    "desc": "Olympic wrestler",
+    "sl": 26
    },
    {
-    "name": "Nabaruru Batiri",
-    "desc": "Kiribati footballer",
-    "sl": 7
+    "name": "Ilzat Akhmetov",
+    "desc": "Russian association football player",
+    "sl": 26
    },
    {
-    "name": "Lataisi Mwea",
-    "desc": "Kiribati athlete",
-    "sl": 7
+    "name": "Mirlan Murzaev",
+    "desc": "Kyrgyzstani footballer",
+    "sl": 24
    },
    {
-    "name": "Rabangaki Nawai",
-    "desc": "Kiribati sprinter",
-    "sl": 6
+    "name": "Kanatbek Begaliev",
+    "desc": "Olympic wrestler",
+    "sl": 21
    }
   ],
   "LAO": [
@@ -2395,31 +2417,58 @@
     "sl": 48
    },
    {
-    "name": "Rainis",
-    "desc": "Latvian poet (1865–1929)",
-    "sl": 46
-   },
-   {
     "name": "Marija Naumova",
     "desc": "Latvian singer and songwriter (born 1973)",
     "sl": 46
+   },
+   {
+    "name": "Rainis",
+    "desc": "Latvian poet (1865–1929)",
+    "sl": 46
+   }
+  ],
+  "JPN": [
+   {
+    "name": "Matsuo Bashō",
+    "desc": "Japanese poet（1644–1694）",
+    "sl": 203
+   },
+   {
+    "name": "Naruhito",
+    "desc": "Emperor of Japan (born 1960)",
+    "sl": 189
+   },
+   {
+    "name": "Katsushika Hokusai",
+    "desc": "Japanese artist (1760-1849)",
+    "sl": 178
+   },
+   {
+    "name": "Akira Kurosawa",
+    "desc": "Japanese filmmaker (1910–1998)",
+    "sl": 178
+   },
+   {
+    "name": "Hirohito",
+    "desc": "Emperor of Japan from 1926 to 1989",
+    "sl": 159
    }
   ],
   "LBN": [
    {
     "name": "Layal Abboud",
     "desc": "Lebanese pop singer",
-    "sl": 101
+    "sl": 102
    },
    {
     "name": "Amin Maalouf",
     "desc": "Francophone Lebanese writer based in Frances",
-    "sl": 71
+    "sl": 72
    },
    {
     "name": "Nancy Ajram",
     "desc": "Lebanese singer and actress",
-    "sl": 61
+    "sl": 62
    },
    {
     "name": "Mika",
@@ -2430,55 +2479,6 @@
     "name": "Fairuz",
     "desc": "Lebanese singer and actress",
     "sl": 56
-   }
-  ],
-  "KGZ": [
-   {
-    "name": "Chingiz Aĭtmatov",
-    "desc": "Soviet and Kyrgyz author (1928–2008)",
-    "sl": 100
-   },
-   {
-    "name": "Aisuluu Tynybekova",
-    "desc": "Olympic wrestler",
-    "sl": 26
-   },
-   {
-    "name": "Ilzat Akhmetov",
-    "desc": "Russian association football player",
-    "sl": 26
-   },
-   {
-    "name": "Mirlan Murzaev",
-    "desc": "Kyrgyzstani footballer",
-    "sl": 24
-   }
-  ],
-  "LBR": [
-   {
-    "name": "Darlington Nagbe",
-    "desc": "American soccer player",
-    "sl": 20
-   },
-   {
-    "name": "Alex Nimely",
-    "desc": "Liberian footballer",
-    "sl": 20
-   },
-   {
-    "name": "Sekou Oliseh",
-    "desc": "Liberian footballer",
-    "sl": 19
-   },
-   {
-    "name": "Christopher Wreh",
-    "desc": "Professional footballer",
-    "sl": 15
-   },
-   {
-    "name": "William Jebor",
-    "desc": "Liberian footballer (born 1991)",
-    "sl": 14
    }
   ],
   "LSO": [
@@ -2508,11 +2508,65 @@
     "sl": 18
    }
   ],
+  "LBR": [
+   {
+    "name": "Darlington Nagbe",
+    "desc": "American soccer player",
+    "sl": 20
+   },
+   {
+    "name": "Sekou Oliseh",
+    "desc": "Liberian footballer",
+    "sl": 20
+   },
+   {
+    "name": "Alex Nimely",
+    "desc": "Liberian footballer",
+    "sl": 20
+   },
+   {
+    "name": "Christopher Wreh",
+    "desc": "Professional footballern of Liberia",
+    "sl": 16
+   },
+   {
+    "name": "William Jebor",
+    "desc": "Liberian footballer (born 1991)",
+    "sl": 15
+   }
+  ],
   "LBY": [
    {
     "name": "Idris I of Libya",
     "desc": "King of Libya from 1951 to 1969",
     "sl": 58
+   }
+  ],
+  "ITA": [
+   {
+    "name": "Enrico Fermi",
+    "desc": "Italian-American physicist (1901–1954)",
+    "sl": 174
+   },
+   {
+    "name": "Federico Fellini",
+    "desc": "Italian filmmaker (1920–1993)",
+    "sl": 164
+   },
+   {
+    "name": "Umberto Eco",
+    "desc": "Italian semiotician, essayist, philosopher, literary critic, and novelist (1932–2016)",
+    "sl": 151
+   },
+   {
+    "name": "Sophia Loren",
+    "desc": "Italian actress (born 1934)",
+    "sl": 133
+   },
+   {
+    "name": "Francesco Totti",
+    "desc": "Italian association football player",
+    "sl": 126
    }
   ],
   "LIE": [
@@ -2556,7 +2610,7 @@
    {
     "name": "Hugo Gernsback",
     "desc": "American inventor, writer, editor and publisher (1884–1967)",
-    "sl": 43
+    "sl": 44
    },
    {
     "name": "Edward Steichen",
@@ -2564,9 +2618,9 @@
     "sl": 36
    },
    {
-    "name": "Fränk Schleck",
-    "desc": "Luxembourgish cyclist",
-    "sl": 34
+    "name": "Vicky Krieps",
+    "desc": "Luxembourgian-German actress (born 1983)",
+    "sl": 35
    }
   ],
   "MDG": [
@@ -2584,33 +2638,6 @@
     "name": "Anicet Andrianantenaina",
     "desc": "Malagasy footballer",
     "sl": 21
-   }
-  ],
-  "MWI": [
-   {
-    "name": "William Kamkwamba",
-    "desc": "Malawian inventor and author",
-    "sl": 28
-   },
-   {
-    "name": "Jabulani Linje",
-    "desc": "Malawian association football player",
-    "sl": 23
-   },
-   {
-    "name": "Russell Mwafulirwa",
-    "desc": "Malawian footballer",
-    "sl": 19
-   },
-   {
-    "name": "Tabitha Chawinga",
-    "desc": "Malawian association football player",
-    "sl": 18
-   },
-   {
-    "name": "Kinnah Phiri",
-    "desc": "Malawian football player and manager",
-    "sl": 15
    }
   ],
   "LTU": [
@@ -2640,6 +2667,33 @@
     "sl": 50
    }
   ],
+  "MWI": [
+   {
+    "name": "William Kamkwamba",
+    "desc": "Malawian inventor and author",
+    "sl": 29
+   },
+   {
+    "name": "Jabulani Linje",
+    "desc": "Malawian association football player",
+    "sl": 23
+   },
+   {
+    "name": "Russell Mwafulirwa",
+    "desc": "Malawian footballer",
+    "sl": 19
+   },
+   {
+    "name": "Tabitha Chawinga",
+    "desc": "Malawian association football player",
+    "sl": 18
+   },
+   {
+    "name": "Kinnah Phiri",
+    "desc": "Malawian football player and manager",
+    "sl": 15
+   }
+  ],
   "MDV": [
    {
     "name": "Ali Ashfaq",
@@ -2657,41 +2711,14 @@
     "sl": 10
    },
    {
-    "name": "Afa Ismail",
-    "desc": "Maldivian sprinter",
-    "sl": 9
-   },
-   {
     "name": "Ibrahim Nishwan",
     "desc": "Maldivian swimmer",
     "sl": 9
-   }
-  ],
-  "MYS": [
-   {
-    "name": "Michelle Yeoh",
-    "desc": "Malaysian actress (born 1962)",
-    "sl": 78
    },
    {
-    "name": "Siti Nurhaliza",
-    "desc": "Malaysian singer, actress, and model",
-    "sl": 78
-   },
-   {
-    "name": "P. Ramlee",
-    "desc": "Malaysian singer, actor and film director (1929–1973)",
-    "sl": 65
-   },
-   {
-    "name": "James Wan",
-    "desc": "Malaysian-Australian filmmaker (born 1977)",
-    "sl": 58
-   },
-   {
-    "name": "Abdul Halim of Kedah",
-    "desc": "5th Yang di-Pertuan Agong and Sultan of Kedah",
-    "sl": 46
+    "name": "Afa Ismail",
+    "desc": "Maldivian sprinter",
+    "sl": 9
    }
   ],
   "MLI": [
@@ -2721,11 +2748,38 @@
     "sl": 39
    }
   ],
+  "MYS": [
+   {
+    "name": "Michelle Yeoh",
+    "desc": "Malaysian actress (born 1962)",
+    "sl": 81
+   },
+   {
+    "name": "Siti Nurhaliza",
+    "desc": "Malaysian singer, actress, and model",
+    "sl": 78
+   },
+   {
+    "name": "P. Ramlee",
+    "desc": "Malaysian singer, actor and film director (1929–1973)",
+    "sl": 65
+   },
+   {
+    "name": "James Wan",
+    "desc": "Malaysian-Australian filmmaker (born 1977)",
+    "sl": 59
+   },
+   {
+    "name": "Abdul Halim of Kedah",
+    "desc": "5th Yang di-Pertuan Agong and Sultan of Kedah",
+    "sl": 48
+   }
+  ],
   "MLT": [
    {
     "name": "Destiny Chukunyere",
     "desc": "Maltese singer",
-    "sl": 41
+    "sl": 42
    },
    {
     "name": "Frans Sammut",
@@ -2806,7 +2860,7 @@
    {
     "name": "Nathacha Appanah",
     "desc": "Mauritian-French author",
-    "sl": 21
+    "sl": 22
    },
    {
     "name": "Ananda Devi",
@@ -2851,60 +2905,6 @@
     "sl": 7
    }
   ],
-  "MEX": [
-   {
-    "name": "Frida Kahlo",
-    "desc": "Mexican painter (1907–1954)",
-    "sl": 200
-   },
-   {
-    "name": "Lila Downs",
-    "desc": "Mexican-American singer-songwriter",
-    "sl": 115
-   },
-   {
-    "name": "Salma Hayek",
-    "desc": "Mexican and American actress (born 1966)",
-    "sl": 106
-   },
-   {
-    "name": "Anthony Quinn",
-    "desc": "Mexican and American actor (1915–2001)",
-    "sl": 84
-   },
-   {
-    "name": "Lupita Nyong'o",
-    "desc": "Mexican-Kenyan actress and film director (born 1983)",
-    "sl": 79
-   }
-  ],
-  "MCO": [
-   {
-    "name": "Léo Ferré",
-    "desc": "French-born Monégasque poet and singer",
-    "sl": 41
-   },
-   {
-    "name": "Valentin Vacherot",
-    "desc": "Monegasque tennis player (born 1998)",
-    "sl": 19
-   },
-   {
-    "name": "Armand Forcherio",
-    "desc": "Monégasque football player and manager",
-    "sl": 17
-   },
-   {
-    "name": "François Joseph Bosio",
-    "desc": "Monegasque sculptor (1768-1845)",
-    "sl": 15
-   },
-   {
-    "name": "Victor Langellotti",
-    "desc": "Monegasque cyclist",
-    "sl": 12
-   }
-  ],
   "MDA": [
    {
     "name": "Natalia Barbu",
@@ -2932,6 +2932,33 @@
     "sl": 34
    }
   ],
+  "MCO": [
+   {
+    "name": "Léo Ferré",
+    "desc": "French-born Monégasque poet and singer",
+    "sl": 42
+   },
+   {
+    "name": "Valentin Vacherot",
+    "desc": "Monegasque tennis player (born 1998)",
+    "sl": 20
+   },
+   {
+    "name": "Armand Forcherio",
+    "desc": "Monégasque football player and manager",
+    "sl": 17
+   },
+   {
+    "name": "François Joseph Bosio",
+    "desc": "Monegasque sculptor (1768-1845)",
+    "sl": 15
+   },
+   {
+    "name": "Victor Langellotti",
+    "desc": "Monegasque cyclist",
+    "sl": 12
+   }
+  ],
   "MNG": [
    {
     "name": "Jügderdemidiin Gürragchaa",
@@ -2957,6 +2984,33 @@
     "name": "Dashdorjiin Natsagdorj",
     "desc": "Mongolian writer and poet (1906–1937)",
     "sl": 21
+   }
+  ],
+  "MEX": [
+   {
+    "name": "Frida Kahlo",
+    "desc": "Mexican painter (1907–1954)",
+    "sl": 201
+   },
+   {
+    "name": "Lila Downs",
+    "desc": "Mexican-American singer-songwriter",
+    "sl": 115
+   },
+   {
+    "name": "Salma Hayek",
+    "desc": "Mexican and American actress (born 1966)",
+    "sl": 106
+   },
+   {
+    "name": "Anthony Quinn",
+    "desc": "Mexican and American actor (1915–2001)",
+    "sl": 84
+   },
+   {
+    "name": "Lupita Nyong'o",
+    "desc": "Mexican-Kenyan actress and film director (born 1983)",
+    "sl": 81
    }
   ],
   "MNE": [
@@ -3020,13 +3074,13 @@
     "sl": 76
    },
    {
-    "name": "Mohammed V of Morocco",
-    "desc": "King of Morocco (1909-1961)",
-    "sl": 56
-   },
-   {
     "name": "Fatema Mernissi",
     "desc": "1940-2015, Moroccan sociologist, writer and feminist",
+    "sl": 57
+   },
+   {
+    "name": "Mohammed V of Morocco",
+    "desc": "King of Morocco (1909-1961)",
     "sl": 56
    },
    {
@@ -3049,44 +3103,22 @@
    {
     "name": "Mindon Min",
     "desc": "King of Burma (1808–1878)",
-    "sl": 25
+    "sl": 26
    },
    {
     "name": "Bodawpaya",
     "desc": "1745-1819, sixth king of the Konbaung Dynasty of Burma.",
-    "sl": 21
+    "sl": 22
    },
    {
     "name": "Bagyidaw",
     "desc": "King of Burma (1784-1846)",
-    "sl": 19
+    "sl": 20
    },
    {
     "name": "Tharrawaddy Min",
     "desc": "King of Burma",
-    "sl": 15
-   }
-  ],
-  "NRU": [
-   {
-    "name": "Aweida",
-    "desc": "King of Nauru",
     "sl": 16
-   },
-   {
-    "name": "Margaret Hendrie",
-    "desc": "Nauruan writer (1924–1990)",
-    "sl": 14
-   },
-   {
-    "name": "Alopua Petoa",
-    "desc": "Tuvuluan footballer",
-    "sl": 13
-   },
-   {
-    "name": "Jonah Harris",
-    "desc": "Nauruan track and field athlete",
-    "sl": 9
    }
   ],
   "NAM": [
@@ -3116,6 +3148,28 @@
     "sl": 22
    }
   ],
+  "NRU": [
+   {
+    "name": "Aweida",
+    "desc": "King of Nauru",
+    "sl": 16
+   },
+   {
+    "name": "Margaret Hendrie",
+    "desc": "Nauruan writer (1924–1990)",
+    "sl": 14
+   },
+   {
+    "name": "Alopua Petoa",
+    "desc": "Tuvuluan footballer",
+    "sl": 13
+   },
+   {
+    "name": "Jonah Harris",
+    "desc": "Nauruan track and field athlete",
+    "sl": 9
+   }
+  ],
   "NPL": [
    {
     "name": "Suman Pokhrel",
@@ -3133,14 +3187,14 @@
     "sl": 53
    },
    {
-    "name": "Udit Narayan Jha",
-    "desc": "Nepalese playback singer",
-    "sl": 41
-   },
-   {
     "name": "Mahendra I of Nepal",
     "desc": "King of Nepal (1920-1972)",
     "sl": 37
+   },
+   {
+    "name": "Tribhuvan I of Nepal",
+    "desc": "King of Nepal (1906-1955)",
+    "sl": 34
    }
   ],
   "NLD": [
@@ -3203,11 +3257,11 @@
    {
     "name": "Ernest Rutherford",
     "desc": "New Zealand physicist (1871–1937)",
-    "sl": 174
+    "sl": 175
    },
    {
     "name": "Russell Crowe",
-    "desc": "New Zealand actor",
+    "desc": "New Zealand actor (born 1964)",
     "sl": 125
    },
    {
@@ -3217,13 +3271,40 @@
    },
    {
     "name": "Rosé",
-    "desc": "South Korean-New Zealand singer (born 1997)",
+    "desc": "South Korean-New Zealander singer (born 1997)",
     "sl": 88
    },
    {
     "name": "Lorde",
     "desc": "New Zealand singer, songwriter and producer (born 1996)",
-    "sl": 75
+    "sl": 76
+   }
+  ],
+  "NGA": [
+   {
+    "name": "Wole Soyinka",
+    "desc": "Nigerian author, playwright, poet, translator, novelist, philosopher, essayist, professor, writer and satirical novelist",
+    "sl": 114
+   },
+   {
+    "name": "Chinua Achebe",
+    "desc": "Nigerian novelist, poet, professor, and critic (1930-2013)",
+    "sl": 106
+   },
+   {
+    "name": "Chimamanda Ngozi Adichie",
+    "desc": "Nigerian writer (born 1977)",
+    "sl": 98
+   },
+   {
+    "name": "Mikel John Obi",
+    "desc": "Nigerian association football player (born 1987)",
+    "sl": 67
+   },
+   {
+    "name": "Hakeem Olajuwon",
+    "desc": "Nigerian-American basketball player",
+    "sl": 62
    }
   ],
   "PRK": [
@@ -3251,33 +3332,6 @@
     "name": "Cha Jong-hyok",
     "desc": "North Korean footballer",
     "sl": 26
-   }
-  ],
-  "NGA": [
-   {
-    "name": "Wole Soyinka",
-    "desc": "Nigerian writer and playwright (born 1934)",
-    "sl": 112
-   },
-   {
-    "name": "Chinua Achebe",
-    "desc": "Nigerian novelist, poet, professor, and critic (1930-2013)",
-    "sl": 106
-   },
-   {
-    "name": "Chimamanda Ngozi Adichie",
-    "desc": "Nigerian writer (born 1977)",
-    "sl": 98
-   },
-   {
-    "name": "Mikel John Obi",
-    "desc": "Nigerian association football player (born 1987)",
-    "sl": 67
-   },
-   {
-    "name": "Hakeem Olajuwon",
-    "desc": "Nigerian-American basketball player",
-    "sl": 60
    }
   ],
   "MKD": [
@@ -3334,31 +3388,31 @@
     "sl": 26
    }
   ],
-  "NOR": [
+  "PAK": [
    {
-    "name": "Roald Amundsen",
-    "desc": "Norwegian explorer; first person to reach the South Pole (1872–1928)",
-    "sl": 191
+    "name": "Abdus Salam",
+    "desc": "Theoretical physicist, and Nobel Prize in Physics recipient",
+    "sl": 87
    },
    {
-    "name": "Henrik Ibsen",
-    "desc": "Norwegian playwright and theatre director (1828–1906)",
-    "sl": 172
+    "name": "Nusrat Fateh Ali Khan",
+    "desc": "Pakistani musician, primarily a singer of qawwali (1948-1997)",
+    "sl": 60
    },
    {
-    "name": "Knut Hamsun",
-    "desc": "Norwegian novelist (1859–1952)",
-    "sl": 135
+    "name": "Tariq Ali",
+    "desc": "British political activist, writer, and historian (born 1943)",
+    "sl": 55
    },
    {
-    "name": "Bjørnstjerne Bjørnson",
-    "desc": "Norwegian writer (1832–1910)",
-    "sl": 126
+    "name": "Fatima Jinnah",
+    "desc": "Pakistani dental surgeon, biographer and stateswoman (1893–1967)",
+    "sl": 48
    },
    {
-    "name": "Edvard Munch",
-    "desc": "Norwegian painter (1863–1944)",
-    "sl": 120
+    "name": "Faiz Ahmad Faiz",
+    "desc": "Pakistani Urdu poet and author (1911–1984)",
+    "sl": 37
    }
   ],
   "PLW": [
@@ -3388,6 +3442,33 @@
     "sl": 7
    }
   ],
+  "PNG": [
+   {
+    "name": "Annie La Fleur",
+    "desc": "Olympic medalist in basketball",
+    "sl": 12
+   },
+   {
+    "name": "Ryan Pini",
+    "desc": "Swimmer",
+    "sl": 12
+   },
+   {
+    "name": "Toea Wisil",
+    "desc": "Papua New Guinea sprinter",
+    "sl": 12
+   },
+   {
+    "name": "Raymond Gunemba",
+    "desc": "Papua New Guinean association football player",
+    "sl": 12
+   },
+   {
+    "name": "Alwin Komolong",
+    "desc": "Papuan association football player",
+    "sl": 12
+   }
+  ],
   "PAN": [
    {
     "name": "Jordana Brewster",
@@ -3413,33 +3494,6 @@
     "name": "Aníbal Godoy",
     "desc": "Panamanian association football player",
     "sl": 36
-   }
-  ],
-  "PNG": [
-   {
-    "name": "Annie La Fleur",
-    "desc": "Olympic medalist in basketball",
-    "sl": 12
-   },
-   {
-    "name": "Toea Wisil",
-    "desc": "Papua New Guinea sprinter",
-    "sl": 12
-   },
-   {
-    "name": "Raymond Gunemba",
-    "desc": "Papua New Guinean association football player",
-    "sl": 12
-   },
-   {
-    "name": "Alwin Komolong",
-    "desc": "Papuan association football player",
-    "sl": 12
-   },
-   {
-    "name": "Ryan Pini",
-    "desc": "Swimmer",
-    "sl": 11
    }
   ],
   "PRY": [
@@ -3469,31 +3523,85 @@
     "sl": 44
    }
   ],
-  "PAK": [
+  "NOR": [
    {
-    "name": "Abdus Salam",
-    "desc": "Theoretical physicist, and Nobel Prize in Physics recipient",
-    "sl": 87
+    "name": "Roald Amundsen",
+    "desc": "Norwegian explorer; first person to reach the South Pole (1872–1928)",
+    "sl": 191
    },
    {
-    "name": "Nusrat Fateh Ali Khan",
-    "desc": "Pakistani musician, primarily a singer of qawwali (1948-1997)",
-    "sl": 60
+    "name": "Henrik Ibsen",
+    "desc": "Norwegian playwright and theatre director (1828–1906)",
+    "sl": 172
    },
    {
-    "name": "Tariq Ali",
-    "desc": "British political activist, writer, and historian (born 1943)",
-    "sl": 54
+    "name": "Knut Hamsun",
+    "desc": "Norwegian novelist (1859–1952)",
+    "sl": 135
    },
    {
-    "name": "Fatima Jinnah",
-    "desc": "Pakistani dental surgeon, biographer and stateswoman (1893–1967)",
+    "name": "Bjørnstjerne Bjørnson",
+    "desc": "Norwegian writer (1832–1910)",
+    "sl": 126
+   },
+   {
+    "name": "Edvard Munch",
+    "desc": "Norwegian painter (1863–1944)",
+    "sl": 120
+   }
+  ],
+  "PHL": [
+   {
+    "name": "José Rizal",
+    "desc": "Filipino nationalist, writer and polymath (1861–1896)",
+    "sl": 91
+   },
+   {
+    "name": "Paulino Alcántara",
+    "desc": "Spanish footballer (1896-1964)",
     "sl": 46
    },
    {
-    "name": "Faiz Ahmad Faiz",
-    "desc": "Pakistani Urdu poet and author (1911–1984)",
-    "sl": 37
+    "name": "Lea Salonga",
+    "desc": "Filipino actress and singer (born 1971)",
+    "sl": 46
+   },
+   {
+    "name": "Jake Zyrus",
+    "desc": "Filipino singer",
+    "sl": 45
+   },
+   {
+    "name": "apl.de.ap",
+    "desc": "Filipino musician",
+    "sl": 43
+   }
+  ],
+  "PRT": [
+   {
+    "name": "Cristiano Ronaldo",
+    "desc": "Portuguese association football player (born 1985)",
+    "sl": 215
+   },
+   {
+    "name": "José Saramago",
+    "desc": "Portuguese novelist (1922–2010)",
+    "sl": 136
+   },
+   {
+    "name": "Fernando Pessoa",
+    "desc": "Portuguese poet, writer, and philosopher (1888–1935); creator of the heteronymic system including Alberto Caeiro, Ricardo Reis, Álvaro de Campos, and Bernardo Soares",
+    "sl": 106
+   },
+   {
+    "name": "Luís Figo",
+    "desc": "Portuguese football player and philatelist (born 1972)",
+    "sl": 80
+   },
+   {
+    "name": "Diogo Jota",
+    "desc": "Portuguese footballer (1996-2025)",
+    "sl": 73
    }
   ],
   "PER": [
@@ -3523,11 +3631,38 @@
     "sl": 55
    }
   ],
+  "QAT": [
+   {
+    "name": "Hassan Al Haidos",
+    "desc": "Qatari footballer",
+    "sl": 39
+   },
+   {
+    "name": "Ahmed Yasser",
+    "desc": "Qatari association football player",
+    "sl": 31
+   },
+   {
+    "name": "Abdelkarim Hassan",
+    "desc": "Qatari footballer",
+    "sl": 30
+   },
+   {
+    "name": "Saad Al Sheeb",
+    "desc": "Football player",
+    "sl": 30
+   },
+   {
+    "name": "Assim Madibo",
+    "desc": "Qatari association football player",
+    "sl": 29
+   }
+  ],
   "POL": [
    {
     "name": "John Paul II",
     "desc": "Pope, cardinal, bishop, priest, author",
-    "sl": 209
+    "sl": 210
    },
    {
     "name": "Henryk Sienkiewicz",
@@ -3537,7 +3672,7 @@
    {
     "name": "Wisława Szymborska",
     "desc": "Polish poet, Nobel Prize winner (1923–2012)",
-    "sl": 122
+    "sl": 123
    },
    {
     "name": "Isaac Bashevis Singer",
@@ -3548,60 +3683,6 @@
     "name": "Robert Lewandowski",
     "desc": "Polish association football player (born 1988)",
     "sl": 106
-   }
-  ],
-  "DEU": [
-   {
-    "name": "Albert Einstein",
-    "desc": "German-born theoretical physicist (1879–1955)",
-    "sl": 322
-   },
-   {
-    "name": "Hermann Hesse",
-    "desc": "Nobel Prize winning German-Swiss poet, novelist and painter (1877–1962)",
-    "sl": 163
-   },
-   {
-    "name": "Johannes Brahms",
-    "desc": "German composer (1833–1897)",
-    "sl": 162
-   },
-   {
-    "name": "Martin Heidegger",
-    "desc": "German philosopher (1889–1976)",
-    "sl": 149
-   },
-   {
-    "name": "Wilhelm II",
-    "desc": "As King of Prussia last German Emperor from 1888 to 1918 (1859–1941)",
-    "sl": 130
-   }
-  ],
-  "PHL": [
-   {
-    "name": "José Rizal",
-    "desc": "Filipino nationalist, writer and polymath (1861–1896)",
-    "sl": 89
-   },
-   {
-    "name": "Paulino Alcántara",
-    "desc": "Spanish footballer (1896-1964)",
-    "sl": 46
-   },
-   {
-    "name": "Jake Zyrus",
-    "desc": "Filipino singer",
-    "sl": 45
-   },
-   {
-    "name": "Lea Salonga",
-    "desc": "Filipino actress and singer (born 1971)",
-    "sl": 45
-   },
-   {
-    "name": "apl.de.ap",
-    "desc": "Filipino musician",
-    "sl": 43
    }
   ],
   "COG": [
@@ -3626,63 +3707,9 @@
     "sl": 18
    },
    {
-    "name": "Férébory Doré",
-    "desc": "Footballer",
+    "name": "Lucien Aubey",
+    "desc": "Congolese and French footballer",
     "sl": 16
-   }
-  ],
-  "QAT": [
-   {
-    "name": "Hassan Al Haidos",
-    "desc": "Qatari footballer",
-    "sl": 39
-   },
-   {
-    "name": "Akram Afif",
-    "desc": "Qatari association football player (born 1996)",
-    "sl": 38
-   },
-   {
-    "name": "Ahmed Yasser",
-    "desc": "Qatari association football player",
-    "sl": 31
-   },
-   {
-    "name": "Abdelkarim Hassan",
-    "desc": "Qatari footballer",
-    "sl": 30
-   },
-   {
-    "name": "Saad Al Sheeb",
-    "desc": "Football player",
-    "sl": 30
-   }
-  ],
-  "PRT": [
-   {
-    "name": "Cristiano Ronaldo",
-    "desc": "Portuguese association football player (born 1985)",
-    "sl": 214
-   },
-   {
-    "name": "José Saramago",
-    "desc": "Portuguese novelist (1922–2010)",
-    "sl": 136
-   },
-   {
-    "name": "Fernando Pessoa",
-    "desc": "Portuguese poet, writer, and philosopher (1888–1935); creator of the heteronymic system including Alberto Caeiro, Ricardo Reis, Álvaro de Campos, and Bernardo Soares",
-    "sl": 106
-   },
-   {
-    "name": "Luís Figo",
-    "desc": "Portuguese football player and philatelist (born 1972)",
-    "sl": 80
-   },
-   {
-    "name": "Diogo Jota",
-    "desc": "Portuguese footballer (1996-2025)",
-    "sl": 72
    }
   ],
   "RWA": [
@@ -3743,7 +3770,7 @@
    {
     "name": "Julien Alfred",
     "desc": "Saint Lucian sprinter (born 2001)",
-    "sl": 42
+    "sl": 43
    },
    {
     "name": "Levern Spencer",
@@ -3756,42 +3783,15 @@
     "sl": 18
    }
   ],
-  "JPN": [
-   {
-    "name": "Matsuo Bashō",
-    "desc": "Japanese poet（1644–1694）",
-    "sl": 202
-   },
-   {
-    "name": "Akira Kurosawa",
-    "desc": "Japanese filmmaker (1910–1998)",
-    "sl": 177
-   },
-   {
-    "name": "Katsushika Hokusai",
-    "desc": "Japanese artist (1760-1849)",
-    "sl": 177
-   },
-   {
-    "name": "Haruki Murakami",
-    "desc": "Japanese writer (born 1949)",
-    "sl": 130
-   },
-   {
-    "name": "Yasunari Kawabata",
-    "desc": "Japanese novelist (1899–1972)",
-    "sl": 125
-   }
-  ],
   "WSM": [
-   {
-    "name": "David Tua",
-    "desc": "New Zealand professional heavyweight boxer",
-    "sl": 20
-   },
    {
     "name": "Frankie Adams",
     "desc": "New Zealand actress and amateur boxer",
+    "sl": 20
+   },
+   {
+    "name": "David Tua",
+    "desc": "New Zealand professional heavyweight boxer",
     "sl": 20
    },
    {
@@ -3800,21 +3800,21 @@
     "sl": 15
    },
    {
-    "name": "Silao Malo",
-    "desc": "Football player",
+    "name": "Brian Lima",
+    "desc": "Samoan rugby union footballer",
     "sl": 11
    },
    {
-    "name": "Brian Lima",
-    "desc": "Samoan rugby union footballer",
-    "sl": 10
+    "name": "Silao Malo",
+    "desc": "Football player",
+    "sl": 11
    }
   ],
   "VCT": [
    {
     "name": "Adonal Foyle",
     "desc": "American basketball player",
-    "sl": 17
+    "sl": 18
    },
    {
     "name": "Sancho Lyttle",
@@ -3837,11 +3837,38 @@
     "sl": 13
    }
   ],
+  "RUS": [
+   {
+    "name": "Valentina Tereshkova",
+    "desc": "Russian cosmonaut and pilot, first woman to have flown in space (born 1937)",
+    "sl": 133
+   },
+   {
+    "name": "Valery Leontiev",
+    "desc": "Russian singer",
+    "sl": 128
+   },
+   {
+    "name": "Maria Sharapova",
+    "desc": "Russian tennis player",
+    "sl": 114
+   },
+   {
+    "name": "Alla Pugacheva",
+    "desc": "Soviet-Russian singer, composer, and actress",
+    "sl": 109
+   },
+   {
+    "name": "Mikhail Kalashnikov",
+    "desc": "Soviet and Russian small arms designer (1919–2013)",
+    "sl": 98
+   }
+  ],
   "ROU": [
    {
     "name": "Herta Müller",
     "desc": "German-Romanian novelist, poet and essayist (born 1953)",
-    "sl": 127
+    "sl": 128
    },
    {
     "name": "Eugène Ionesco",
@@ -3851,44 +3878,17 @@
    {
     "name": "Nadia Comăneci",
     "desc": "Romanian gymnast and five-time Olympic gold medalist (born 1961)",
-    "sl": 93
+    "sl": 94
    },
    {
     "name": "Tristan Tzara",
     "desc": "Romanian-French poet (1896–1963)",
-    "sl": 84
+    "sl": 85
    },
    {
     "name": "Emil Cioran",
     "desc": "Romanian-French philosopher and essayist (1911–1995)",
     "sl": 83
-   }
-  ],
-  "STP": [
-   {
-    "name": "Naide Gomes",
-    "desc": "Portuguese retired athlete",
-    "sl": 26
-   },
-   {
-    "name": "Conceição Lima",
-    "desc": "São Tomé and Príncipe poet",
-    "sl": 16
-   },
-   {
-    "name": "Olinda Beja",
-    "desc": "São Tomé and Príncipe poet, writer and narrator",
-    "sl": 13
-   },
-   {
-    "name": "Sara Pinto Coelho",
-    "desc": "Portuguese writer",
-    "sl": 11
-   },
-   {
-    "name": "Francisco Tenreiro",
-    "desc": "São Toméan writer (1921-1963)",
-    "sl": 9
    }
   ],
   "SMR": [
@@ -3918,11 +3918,38 @@
     "sl": 18
    }
   ],
+  "STP": [
+   {
+    "name": "Naide Gomes",
+    "desc": "Portuguese retired athlete",
+    "sl": 27
+   },
+   {
+    "name": "Conceição Lima",
+    "desc": "São Tomé and Príncipe poet",
+    "sl": 17
+   },
+   {
+    "name": "Olinda Beja",
+    "desc": "São Tomé and Príncipe poet, writer and narrator",
+    "sl": 13
+   },
+   {
+    "name": "Sara Pinto Coelho",
+    "desc": "Portuguese writer",
+    "sl": 11
+   },
+   {
+    "name": "Francisco Tenreiro",
+    "desc": "São Toméan writer (1921-1963)",
+    "sl": 9
+   }
+  ],
   "SAU": [
    {
     "name": "Abdullah of Saudi Arabia",
     "desc": "King of Saudi Arabia from 2005 to 2015 (1924–2015)",
-    "sl": 109
+    "sl": 110
    },
    {
     "name": "Ibn Saud",
@@ -3932,7 +3959,7 @@
    {
     "name": "King Faisal bin Abdulaziz Al Saud",
     "desc": "King of Saudi Arabia from 1964 to 1975",
-    "sl": 82
+    "sl": 83
    },
    {
     "name": "Fahd bin Abdulaziz Al Saud",
@@ -3969,34 +3996,34 @@
    {
     "name": "Nicolas Jackson",
     "desc": "Senegalese association football player",
-    "sl": 44
+    "sl": 45
    }
   ],
-  "RUS": [
+  "SRB": [
    {
-    "name": "Valentina Tereshkova",
-    "desc": "Russian cosmonaut and pilot, first woman to have flown in space (born 1937)",
-    "sl": 132
+    "name": "Novak Djokovic",
+    "desc": "Serbian tennis player (born 1987)",
+    "sl": 155
    },
    {
-    "name": "Valery Leontiev",
-    "desc": "Russian singer",
-    "sl": 129
+    "name": "Nemanja Vidić",
+    "desc": "Serbian association football player (born 1981)",
+    "sl": 78
    },
    {
-    "name": "Maria Sharapova",
-    "desc": "Russian tennis player",
-    "sl": 113
+    "name": "Marina Abramović",
+    "desc": "Serbian performance artist (born 1946)",
+    "sl": 71
    },
    {
-    "name": "Alla Pugacheva",
-    "desc": "Soviet-Russian singer, composer, and actress",
-    "sl": 109
+    "name": "Ana Ivanovic",
+    "desc": "Serbian tennis player",
+    "sl": 70
    },
    {
-    "name": "Mikhail Kalashnikov",
-    "desc": "Soviet and Russian small arms designer (1919–2013)",
-    "sl": 98
+    "name": "Mileva Marić",
+    "desc": "Serbian mathematician and wife of Albert Einstein (1875–1948)",
+    "sl": 68
    }
   ],
   "SYC": [
@@ -4026,60 +4053,6 @@
     "sl": 8
    }
   ],
-  "SRB": [
-   {
-    "name": "Novak Djokovic",
-    "desc": "Serbian tennis player (born 1987)",
-    "sl": 154
-   },
-   {
-    "name": "Nemanja Vidić",
-    "desc": "Serbian association football player (born 1981)",
-    "sl": 78
-   },
-   {
-    "name": "Marina Abramović",
-    "desc": "Serbian performance artist (born 1946)",
-    "sl": 71
-   },
-   {
-    "name": "Ana Ivanovic",
-    "desc": "Serbian tennis player",
-    "sl": 70
-   },
-   {
-    "name": "Mileva Marić",
-    "desc": "Serbian mathematician and wife of Albert Einstein (1875–1948)",
-    "sl": 68
-   }
-  ],
-  "SLE": [
-   {
-    "name": "Nathaniel Chalobah",
-    "desc": "English footballer (born 1994)",
-    "sl": 34
-   },
-   {
-    "name": "Rodney Strasser",
-    "desc": "Sierra Leonean footballer",
-    "sl": 28
-   },
-   {
-    "name": "Mohamed Kallon",
-    "desc": "Sierra Leonean footballer",
-    "sl": 27
-   },
-   {
-    "name": "Michaela DePrince",
-    "desc": "Sierra Leonean-American ballet dancer (1995–2024)",
-    "sl": 26
-   },
-   {
-    "name": "Eunice Barber",
-    "desc": "Sierra Leonean athlete competing in heptathlon and long jump",
-    "sl": 25
-   }
-  ],
   "SGP": [
    {
     "name": "Vanessa-Mae",
@@ -4107,10 +4080,64 @@
     "sl": 28
    }
   ],
+  "SLE": [
+   {
+    "name": "Nathaniel Chalobah",
+    "desc": "English footballer (born 1994)",
+    "sl": 34
+   },
+   {
+    "name": "Rodney Strasser",
+    "desc": "Sierra Leonean footballer",
+    "sl": 28
+   },
+   {
+    "name": "Mohamed Kallon",
+    "desc": "Sierra Leonean footballer",
+    "sl": 28
+   },
+   {
+    "name": "Michaela DePrince",
+    "desc": "Sierra Leonean-American ballet dancer (1995–2024)",
+    "sl": 26
+   },
+   {
+    "name": "Eunice Barber",
+    "desc": "Sierra Leonean athlete competing in heptathlon and long jump",
+    "sl": 25
+   }
+  ],
+  "SVK": [
+   {
+    "name": "Marek Hamšík",
+    "desc": "Slovak footballer (born 1987)",
+    "sl": 65
+   },
+   {
+    "name": "Martin Škrtel",
+    "desc": "Slovak association football player",
+    "sl": 55
+   },
+   {
+    "name": "Dominika Cibulková",
+    "desc": "Slovak tennis player",
+    "sl": 48
+   },
+   {
+    "name": "Juraj Kucka",
+    "desc": "Slovak association football player",
+    "sl": 47
+   },
+   {
+    "name": "Ľubomír Moravčík",
+    "desc": "Slovak and French association football player",
+    "sl": 47
+   }
+  ],
   "SLB": [
    {
     "name": "Henry Fa'arodo",
-    "desc": "Solomon Island professional footballer",
+    "desc": "Solomon Island association football player (born 1982)",
     "sl": 15
    },
    {
@@ -4138,7 +4165,7 @@
    {
     "name": "Waris Dirie",
     "desc": "Somali model, author, actress, activist",
-    "sl": 58
+    "sl": 59
    },
    {
     "name": "Iman",
@@ -4165,12 +4192,12 @@
    {
     "name": "Nadine Gordimer",
     "desc": "South African writer (1923–2014)",
-    "sl": 128
+    "sl": 129
    },
    {
     "name": "Charlize Theron",
     "desc": "South African and American actress (born 1975)",
-    "sl": 118
+    "sl": 119
    },
    {
     "name": "J. M. Coetzee",
@@ -4186,6 +4213,33 @@
     "name": "Sydney Brenner",
     "desc": "South African-British biologist, Nobel prize in Physiology or Medicine 2002 (1927–2019)",
     "sl": 71
+   }
+  ],
+  "KOR": [
+   {
+    "name": "Han Kang",
+    "desc": "South Korean writer",
+    "sl": 100
+   },
+   {
+    "name": "Psy",
+    "desc": "South Korean singer (born 1977)",
+    "sl": 99
+   },
+   {
+    "name": "Jennie",
+    "desc": "South Korean singer-songwriter and rapper (born 1996)",
+    "sl": 83
+   },
+   {
+    "name": "Son Heung-min",
+    "desc": "South Korean association football player (born 1992)",
+    "sl": 79
+   },
+   {
+    "name": "Yun Hyon-seok",
+    "desc": "South Korean poet, writer and LGBT activist",
+    "sl": 79
    }
   ],
   "SSD": [
@@ -4210,80 +4264,9 @@
     "sl": 19
    },
    {
-    "name": "James Moga",
-    "desc": "South Sudanese footballer",
+    "name": "Duop Reath",
+    "desc": "South Sudanese basketball player",
     "sl": 18
-   }
-  ],
-  "KOR": [
-   {
-    "name": "Han Kang",
-    "desc": "South Korean writer",
-    "sl": 100
-   },
-   {
-    "name": "Psy",
-    "desc": "South Korean singer (born 1977)",
-    "sl": 99
-   },
-   {
-    "name": "Jennie",
-    "desc": "South Korean singer-songwriter and rapper (born 1996)",
-    "sl": 80
-   },
-   {
-    "name": "Yun Hyon-seok",
-    "desc": "South Korean poet, writer and LGBT activist",
-    "sl": 79
-   },
-   {
-    "name": "Lee Min-ho",
-    "desc": "South Korean actor, singer and model",
-    "sl": 78
-   }
-  ],
-  "LKA": [
-   {
-    "name": "Susanthika Jayasinghe",
-    "desc": "Sri Lankan sprinter",
-    "sl": 24
-   },
-   {
-    "name": "Shehan Karunatilaka",
-    "desc": "Sri Lankan writer",
-    "sl": 23
-   },
-   {
-    "name": "Asha de Vos",
-    "desc": "Marine biologist",
-    "sl": 22
-   }
-  ],
-  "SVK": [
-   {
-    "name": "Marek Hamšík",
-    "desc": "Slovak footballer (born 1987)",
-    "sl": 65
-   },
-   {
-    "name": "Martin Škrtel",
-    "desc": "Slovak association football player",
-    "sl": 55
-   },
-   {
-    "name": "Dominika Cibulková",
-    "desc": "Slovak tennis player",
-    "sl": 48
-   },
-   {
-    "name": "Daniela Hantuchová",
-    "desc": "Slovak tennis player",
-    "sl": 47
-   },
-   {
-    "name": "Juraj Kucka",
-    "desc": "Slovak association football player",
-    "sl": 47
    }
   ],
   "SDN": [
@@ -4306,114 +4289,55 @@
     "name": "Ismail Ahmed Ismail",
     "desc": "Sudanese runner",
     "sl": 26
+   },
+   {
+    "name": "Mahmoud Muhammad Taha",
+    "desc": "Sudanese philosopher (1909-1985)",
+    "sl": 21
    }
   ],
-  "ESP": [
+  "LKA": [
    {
-    "name": "Pablo Picasso",
-    "desc": "Spanish painter and sculptor (1881–1973)",
-    "sl": 265
+    "name": "Shehan Karunatilaka",
+    "desc": "Sri Lankan writer",
+    "sl": 25
    },
    {
-    "name": "Salvador Dalí",
-    "desc": "Spanish artist (1904–1989)",
-    "sl": 247
+    "name": "Susanthika Jayasinghe",
+    "desc": "Sri Lankan sprinter",
+    "sl": 24
    },
    {
-    "name": "Francisco Goya",
-    "desc": "Spanish painter and printmaker (1746–1828)",
-    "sl": 188
-   },
-   {
-    "name": "Diego Velázquez",
-    "desc": "Spanish painter (1599–1660)",
-    "sl": 167
-   },
-   {
-    "name": "Rafael Nadal",
-    "desc": "Spanish tennis player (born 1986)",
-    "sl": 155
+    "name": "Asha de Vos",
+    "desc": "Marine biologist",
+    "sl": 23
    }
   ],
-  "SWE": [
+  "SVN": [
    {
-    "name": "Basshunter",
-    "desc": "Swedish singer, record producer, and DJ",
-    "sl": 221
+    "name": "Slavoj Žižek",
+    "desc": "Slovenian philosopher (born 1949)",
+    "sl": 99
    },
    {
-    "name": "Carl Linnaeus",
-    "desc": "Swedish botanist, physician, and zoologist (1707–1778); developed the foundations of modern taxonomy",
-    "sl": 215
+    "name": "Tadej Pogačar",
+    "desc": "Slovenian cyclist (born 1998)",
+    "sl": 61
    },
    {
-    "name": "Alfred Nobel",
-    "desc": "Swedish chemist and inventor (1833–1896)",
-    "sl": 193
+    "name": "Jan Oblak",
+    "desc": "Slovenian association football player (born 1993)",
+    "sl": 59
    },
    {
-    "name": "Ingmar Bergman",
-    "desc": "Swedish director and screenwriter (1918–2007)",
-    "sl": 165
+    "name": "Luka Dončić",
+    "desc": "Slovenian basketball player (born 1999)",
+    "sl": 58
    },
    {
-    "name": "Selma Lagerlöf",
-    "desc": "Swedish writer (1858–1940)",
-    "sl": 155
-   }
-  ],
-  "SYR": [
-   {
-    "name": "Yusra Mardini",
-    "desc": "German Syrian swimmer",
-    "sl": 48
-   },
-   {
-    "name": "Michel Aflaq",
-    "desc": "Syrian philosopher, sociologist and Arab nationalist (1910–1989)",
-    "sl": 43
-   },
-   {
-    "name": "Michael Ansara",
-    "desc": "American stage, screen, and voice actor (1922–2013)",
-    "sl": 42
-   },
-   {
-    "name": "Ghassan Massoud",
-    "desc": "Syrian actor and filmmaker",
-    "sl": 37
-   },
-   {
-    "name": "Muhammed Faris Al-Aqidi",
-    "desc": "Syrian cosmonaut (1951–2024)",
-    "sl": 30
-   }
-  ],
-  "TWN": [
-   {
-    "name": "Jolin Tsai",
-    "desc": "Taiwanese singer, songwriter, and actress (born 1980)",
-    "sl": 90
-   },
-   {
-    "name": "Ang Lee",
-    "desc": "Taiwanese film director, screenwriter and producer (born 1954)",
-    "sl": 84
-   },
-   {
-    "name": "Teresa Teng",
-    "desc": "Taiwanese ROC singer (1953-1995)",
-    "sl": 81
-   },
-   {
-    "name": "Shu Qi",
-    "desc": "Taiwanese actress (born 1976)",
-    "sl": 46
-   },
-   {
-    "name": "Chou Tzuyu",
-    "desc": "Taiwanese singer (born 1999)",
-    "sl": 46
+    "name": "Samir Handanović",
+    "desc": "Slovenian association football player (born 1984)",
+    "sl": 56
    }
   ],
   "SUR": [
@@ -4443,85 +4367,31 @@
     "sl": 17
    }
   ],
-  "SVN": [
+  "SYR": [
    {
-    "name": "Slavoj Žižek",
-    "desc": "Slovenian philosopher (born 1949)",
-    "sl": 99
+    "name": "Yusra Mardini",
+    "desc": "German Syrian swimmer",
+    "sl": 48
    },
    {
-    "name": "Tadej Pogačar",
-    "desc": "Slovenian cyclist (born 1998)",
-    "sl": 60
+    "name": "Michel Aflaq",
+    "desc": "Syrian philosopher, sociologist and Arab nationalist (1910–1989)",
+    "sl": 43
    },
    {
-    "name": "Jan Oblak",
-    "desc": "Slovenian association football player (born 1993)",
-    "sl": 59
+    "name": "Michael Ansara",
+    "desc": "American stage, screen, and voice actor (1922–2013)",
+    "sl": 42
    },
    {
-    "name": "Luka Dončić",
-    "desc": "Slovenian basketball player (born 1999)",
-    "sl": 58
+    "name": "Ghassan Massoud",
+    "desc": "Syrian actor and filmmaker",
+    "sl": 37
    },
    {
-    "name": "Samir Handanović",
-    "desc": "Slovenian association football player (born 1984)",
-    "sl": 56
-   }
-  ],
-  "TJK": [
-   {
-    "name": "Dilshod Nazarov",
-    "desc": "Tajikistani track and field athlete",
-    "sl": 29
-   },
-   {
-    "name": "Manija Dawlat",
-    "desc": "Tajikistani musician",
-    "sl": 19
-   },
-   {
-    "name": "Rashid Rakhimov",
-    "desc": "Tajik footballer",
-    "sl": 19
-   },
-   {
-    "name": "Parvizdzhon Umarbaev",
-    "desc": "Tajik footballer",
-    "sl": 19
-   },
-   {
-    "name": "Manuchekhr Dzhalilov",
-    "desc": "Footballer",
-    "sl": 19
-   }
-  ],
-  "BHS": [
-   {
-    "name": "Shaunae Miller",
-    "desc": "Bahamian sprinter",
-    "sl": 36
-   },
-   {
-    "name": "Steven Gardiner",
-    "desc": "Bahamian sprinter",
-    "sl": 36
-   },
-   {
-    "name": "Mark Knowles",
-    "desc": "Bahamian tennis player",
-    "sl": 28
-   },
-   {
-    "name": "Deandre Ayton",
-    "desc": "Bahamian basketball player (born 1998)",
-    "sl": 27
-   },
-   {
-    "name": "Buddy Hield",
-    "desc": "Bahamian basketball player (born 1992)",
-    "sl": 25
+    "name": "Muhammed Faris Al-Aqidi",
+    "desc": "Syrian cosmonaut (1951–2024)",
+    "sl": 30
    }
   ],
   "CHE": [
@@ -4533,7 +4403,7 @@
    {
     "name": "Roger Federer",
     "desc": "Swiss tennis player (born 1981)",
-    "sl": 161
+    "sl": 164
    },
    {
     "name": "Paracelsus",
@@ -4549,6 +4419,60 @@
     "name": "Jean Piaget",
     "desc": "Swiss psychologist, biologist, logician, philosopher and academic (1896–1980)",
     "sl": 106
+   }
+  ],
+  "SWE": [
+   {
+    "name": "Basshunter",
+    "desc": "Swedish singer, record producer, and DJ",
+    "sl": 221
+   },
+   {
+    "name": "Carl Linnaeus",
+    "desc": "Swedish botanist, physician, and zoologist (1707–1778); developed the foundations of modern taxonomy",
+    "sl": 216
+   },
+   {
+    "name": "Alfred Nobel",
+    "desc": "Swedish chemist and inventor (1833–1896)",
+    "sl": 193
+   },
+   {
+    "name": "Ingmar Bergman",
+    "desc": "Swedish director and screenwriter (1918–2007)",
+    "sl": 166
+   },
+   {
+    "name": "Selma Lagerlöf",
+    "desc": "Swedish writer (1858–1940)",
+    "sl": 156
+   }
+  ],
+  "TWN": [
+   {
+    "name": "Jolin Tsai",
+    "desc": "Taiwanese singer, songwriter, and actress (born 1980)",
+    "sl": 90
+   },
+   {
+    "name": "Ang Lee",
+    "desc": "Taiwanese film director, screenwriter and producer (born 1954)",
+    "sl": 84
+   },
+   {
+    "name": "Teresa Teng",
+    "desc": "Taiwanese ROC singer (1953-1995)",
+    "sl": 81
+   },
+   {
+    "name": "Shu Qi",
+    "desc": "Taiwanese actress (born 1976)",
+    "sl": 47
+   },
+   {
+    "name": "Chou Tzuyu",
+    "desc": "Taiwanese singer (born 1999)",
+    "sl": 46
    }
   ],
   "TZA": [
@@ -4573,11 +4497,65 @@
     "sl": 23
    }
   ],
+  "TJK": [
+   {
+    "name": "Dilshod Nazarov",
+    "desc": "Tajikistani track and field athlete",
+    "sl": 30
+   },
+   {
+    "name": "Manija Dawlat",
+    "desc": "Tajikistani musician",
+    "sl": 19
+   },
+   {
+    "name": "Rashid Rakhimov",
+    "desc": "Tajik footballer",
+    "sl": 19
+   },
+   {
+    "name": "Parvizdzhon Umarbaev",
+    "desc": "Tajik footballer",
+    "sl": 19
+   },
+   {
+    "name": "Manuchekhr Dzhalilov",
+    "desc": "Footballer",
+    "sl": 19
+   }
+  ],
+  "BHS": [
+   {
+    "name": "Steven Gardiner",
+    "desc": "Bahamian sprinter",
+    "sl": 36
+   },
+   {
+    "name": "Shaunae Miller",
+    "desc": "Bahamian sprinter",
+    "sl": 36
+   },
+   {
+    "name": "Mark Knowles",
+    "desc": "Bahamian tennis player",
+    "sl": 28
+   },
+   {
+    "name": "Deandre Ayton",
+    "desc": "Bahamian basketball player (born 1998)",
+    "sl": 27
+   },
+   {
+    "name": "Buddy Hield",
+    "desc": "Bahamian basketball player (born 1992)",
+    "sl": 25
+   }
+  ],
   "THA": [
    {
     "name": "Lisa",
     "desc": "Thai rapper, singer, dancer and actress (born 1997)",
-    "sl": 83
+    "sl": 84
    },
    {
     "name": "Pumpuang Duangjan",
@@ -4597,7 +4575,7 @@
    {
     "name": "Mongkut",
     "desc": "King of Siam from 1851 to 1868",
-    "sl": 58
+    "sl": 59
    }
   ],
   "TGO": [
@@ -4607,14 +4585,14 @@
     "sl": 71
    },
    {
-    "name": "Moustapha Salifou",
-    "desc": "Togolese association football player",
+    "name": "Kossi Agassa",
+    "desc": "Togolese footballer",
     "sl": 33
    },
    {
-    "name": "Kossi Agassa",
-    "desc": "Togolese footballer",
-    "sl": 32
+    "name": "Moustapha Salifou",
+    "desc": "Togolese association football player",
+    "sl": 33
    },
    {
     "name": "Mohamed Kader",
@@ -4639,6 +4617,11 @@
     "sl": 10
    },
    {
+    "name": "Miro Baldo Bento",
+    "desc": "Indonesian footballer",
+    "sl": 9
+   },
+   {
     "name": "Aguida Amaral",
     "desc": "East Timorese marathon runner",
     "sl": 9
@@ -4647,38 +4630,6 @@
     "name": "Francisco Borja da Costa",
     "desc": "East Timorese poet",
     "sl": 9
-   },
-   {
-    "name": "Juventina Napoleão",
-    "desc": "East Timor distance runner",
-    "sl": 9
-   }
-  ],
-  "GMB": [
-   {
-    "name": "Musa Barrow",
-    "desc": "Gambian association football player",
-    "sl": 30
-   },
-   {
-    "name": "Yankuba Minteh",
-    "desc": "Gambian association football player (born 2004)",
-    "sl": 27
-   },
-   {
-    "name": "Omar Colley",
-    "desc": "Gambian footballer",
-    "sl": 24
-   },
-   {
-    "name": "Jaysuma Saidy Ndure",
-    "desc": "Gambian-Norwegian athlete",
-    "sl": 22
-   },
-   {
-    "name": "Momodou Ceesay",
-    "desc": "Gambian footballer (born 1988)",
-    "sl": 20
    }
   ],
   "TON": [
@@ -4712,7 +4663,7 @@
    {
     "name": "Nicki Minaj",
     "desc": "Trinidadian rapper and singer (born 1982)",
-    "sl": 115
+    "sl": 116
    },
    {
     "name": "V. S. Naipaul",
@@ -4735,38 +4686,65 @@
     "sl": 37
    }
   ],
-  "TUN": [
+  "TUR": [
    {
-    "name": "Abdellatif Kechiche",
-    "desc": "Tunisian-French film director",
-    "sl": 44
+    "name": "Orhan Pamuk",
+    "desc": "Turkish novelist, academic and Nobel laureate (born 1952)",
+    "sl": 139
    },
    {
-    "name": "Ziad Tlemçani",
-    "desc": "Tunisian association football player",
-    "sl": 43
+    "name": "Dani Rodrik",
+    "desc": "Turkish economist and publicist (born 1957)",
+    "sl": 111
    },
    {
-    "name": "Ons Jabeur",
-    "desc": "Tunisian tennis player",
-    "sl": 42
+    "name": "Ahmet Davutoğlu",
+    "desc": "Turkish statesperson and writer (born 1959)",
+    "sl": 89
    },
    {
-    "name": "Ferjani Sassi",
-    "desc": "Tunisian association football player",
-    "sl": 36
+    "name": "Hande Yener",
+    "desc": "Turkish singer (born 1973)",
+    "sl": 80
    },
    {
-    "name": "Albert Memmi",
-    "desc": "French writer of Tunisian-Jewish origin",
-    "sl": 34
+    "name": "Aziz Sancar",
+    "desc": "Turkish geneticist; Nobel Prize in Chemistry 2015",
+    "sl": 77
+   }
+  ],
+  "TKM": [
+   {
+    "name": "Oleg Kononenko",
+    "desc": "Russian cosmonaut",
+    "sl": 35
+   },
+   {
+    "name": "Kurban Berdyev",
+    "desc": "Russian footballer Russian footballer and manager",
+    "sl": 31
+   },
+   {
+    "name": "Ruslan Mingazov",
+    "desc": "Turkmenistan association football player",
+    "sl": 23
+   },
+   {
+    "name": "Wladimir Baýramow",
+    "desc": "Turkmenistan footballer",
+    "sl": 22
+   },
+   {
+    "name": "Rolan Gusev",
+    "desc": "Russian footballer",
+    "sl": 21
    }
   ],
   "TUV": [
    {
     "name": "Etimoni Timuani",
     "desc": "Tuvuluan footballer",
-    "sl": 15
+    "sl": 16
    },
    {
     "name": "Afaese Manoa",
@@ -4816,33 +4794,6 @@
     "sl": 26
    }
   ],
-  "TKM": [
-   {
-    "name": "Oleg Kononenko",
-    "desc": "Russian cosmonaut",
-    "sl": 35
-   },
-   {
-    "name": "Kurban Berdyev",
-    "desc": "Russian footballer Russian footballer and manager",
-    "sl": 31
-   },
-   {
-    "name": "Ruslan Mingazov",
-    "desc": "Turkmenistan association football player",
-    "sl": 23
-   },
-   {
-    "name": "Wladimir Baýramow",
-    "desc": "Turkmenistan footballer",
-    "sl": 22
-   },
-   {
-    "name": "Rolan Gusev",
-    "desc": "Russian footballer",
-    "sl": 21
-   }
-  ],
   "UKR": [
    {
     "name": "Anatoliy Solovyanenko",
@@ -4870,43 +4821,11 @@
     "sl": 69
    }
   ],
-  "TUR": [
-   {
-    "name": "Orhan Pamuk",
-    "desc": "Turkish novelist, academic and Nobel laureate (born 1952)",
-    "sl": 138
-   },
-   {
-    "name": "Dani Rodrik",
-    "desc": "Turkish economist and publicist (born 1957)",
-    "sl": 111
-   },
-   {
-    "name": "Ahmet Davutoğlu",
-    "desc": "Turkish statesperson and writer (born 1959)",
-    "sl": 89
-   },
-   {
-    "name": "Hande Yener",
-    "desc": "Turkish singer (born 1973)",
-    "sl": 80
-   },
-   {
-    "name": "Aziz Sancar",
-    "desc": "Turkish geneticist; Nobel Prize in Chemistry 2015",
-    "sl": 77
-   }
-  ],
   "ARE": [
    {
     "name": "Omar Abdulrahman",
     "desc": "Emirati footballer",
     "sl": 28
-   },
-   {
-    "name": "Khalid Eisa",
-    "desc": "Emirati footballer",
-    "sl": 25
    },
    {
     "name": "Adnan Al Talyani",
@@ -4919,63 +4838,122 @@
     "sl": 25
    },
    {
+    "name": "Khalid Eisa",
+    "desc": "Emirati footballer",
+    "sl": 25
+   },
+   {
     "name": "Hazza Al Mansouri",
     "desc": "Emirati astronaut",
     "sl": 25
    }
   ],
-  "UZB": [
+  "GBR": [
    {
-    "name": "Rustam Kasimdzhanov",
-    "desc": "Uzbekistani chess player",
-    "sl": 52
+    "name": "Charlie Chaplin",
+    "desc": "English actor and filmmaker (1889–1977)",
+    "sl": 265
    },
    {
-    "name": "Abdukodir Khusanov",
-    "desc": "Uzbek association football player",
+    "name": "Elizabeth II",
+    "desc": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)",
+    "sl": 256
+   },
+   {
+    "name": "Stephen Hawking",
+    "desc": "British theoretical physicist, cosmologist and author (1942–2018)",
+    "sl": 203
+   },
+   {
+    "name": "Agatha Christie",
+    "desc": "English mystery and detective writer (1890–1976)",
+    "sl": 200
+   },
+   {
+    "name": "Alan Turing",
+    "desc": "English computer scientist (1912–1954)",
+    "sl": 193
+   }
+  ],
+  "USA": [
+   {
+    "name": "Michael Jackson",
+    "desc": "American singer, songwriter, record producer, and dancer (1958–2009)",
+    "sl": 325
+   },
+   {
+    "name": "Mark Twain",
+    "desc": "American author and humorist (1835–1910)",
+    "sl": 253
+   },
+   {
+    "name": "Marilyn Monroe",
+    "desc": "American actress and model (1926–1962)",
+    "sl": 244
+   },
+   {
+    "name": "Corbin Bleu",
+    "desc": "American actor (born 1989)",
+    "sl": 225
+   },
+   {
+    "name": "Edgar Allan Poe",
+    "desc": "American writer and literary critic (1809–1849)",
+    "sl": 225
+   }
+  ],
+  "GMB": [
+   {
+    "name": "Musa Barrow",
+    "desc": "Gambian association football player",
+    "sl": 30
+   },
+   {
+    "name": "Yankuba Minteh",
+    "desc": "Gambian association football player (born 2004)",
+    "sl": 27
+   },
+   {
+    "name": "Omar Colley",
+    "desc": "Gambian footballer",
+    "sl": 24
+   },
+   {
+    "name": "Jaysuma Saidy Ndure",
+    "desc": "Gambian-Norwegian athlete",
+    "sl": 22
+   },
+   {
+    "name": "Momodou Ceesay",
+    "desc": "Gambian footballer (born 1988)",
+    "sl": 20
+   }
+  ],
+  "TUN": [
+   {
+    "name": "Abdellatif Kechiche",
+    "desc": "Tunisian-French film director",
+    "sl": 44
+   },
+   {
+    "name": "Ziad Tlemçani",
+    "desc": "Tunisian association football player",
     "sl": 43
    },
    {
-    "name": "Eldor Shomurodov",
-    "desc": "Uzbekistani association football player",
-    "sl": 41
+    "name": "Ons Jabeur",
+    "desc": "Tunisian tennis player",
+    "sl": 42
    },
    {
-    "name": "Fozil Musaev",
-    "desc": "Uzbekistani association football player",
-    "sl": 39
+    "name": "Ferjani Sassi",
+    "desc": "Tunisian association football player",
+    "sl": 36
    },
    {
-    "name": "Abbosbek Fayzullaev",
-    "desc": "Uzbek footballer",
-    "sl": 39
-   }
-  ],
-  "URY": [
-   {
-    "name": "Luis Suárez",
-    "desc": "Uruguayan association football player",
-    "sl": 114
-   },
-   {
-    "name": "Natalia Oreiro",
-    "desc": "Uruguayan actress, singer, host, and model",
-    "sl": 98
-   },
-   {
-    "name": "Diego Forlán",
-    "desc": "Uruguayan association football player and manager (born 1979)",
-    "sl": 87
-   },
-   {
-    "name": "Edinson Cavani",
-    "desc": "Uruguayan association football player",
-    "sl": 85
-   },
-   {
-    "name": "Diego Godín",
-    "desc": "Uruguayan association football player (born 1986)",
-    "sl": 76
+    "name": "Albert Memmi",
+    "desc": "French writer of Tunisian-Jewish origin",
+    "sl": 34
    }
   ],
   "VUT": [
@@ -5005,34 +4983,34 @@
     "sl": 9
    }
   ],
-  "VAT": [],
-  "VEN": [
+  "UZB": [
    {
-    "name": "Garbiñe Muguruza",
-    "desc": "Spanish-Venezuelan tennis player",
-    "sl": 63
+    "name": "Rustam Kasimdzhanov",
+    "desc": "Uzbekistani chess player",
+    "sl": 52
    },
    {
-    "name": "Salomón Rondón",
-    "desc": "Venezuelan association football player",
-    "sl": 51
+    "name": "Abdukodir Khusanov",
+    "desc": "Uzbek association football player",
+    "sl": 44
    },
    {
-    "name": "Dayana Mendoza",
-    "desc": "Venezuelan model, actress and beauty pageant contestant",
-    "sl": 40
+    "name": "Javokhir Sindarov",
+    "desc": "Uzbek chess grandmaster and 2026 Candidates Tournament winner",
+    "sl": 42
    },
    {
-    "name": "Gustávo Dudamel",
-    "desc": "Venezuelan conductor and violinist",
-    "sl": 39
+    "name": "Eldor Shomurodov",
+    "desc": "Uzbekistani association football player",
+    "sl": 41
    },
    {
-    "name": "Danny",
-    "desc": "Portuguese footballer",
+    "name": "Fozil Musaev",
+    "desc": "Uzbekistani association football player",
     "sl": 39
    }
   ],
+  "VAT": [],
   "VNM": [
    {
     "name": "Lê Công Vinh",
@@ -5055,36 +5033,36 @@
     "sl": 39
    },
    {
-    "name": "Nguyễn Du",
-    "desc": "Vietnamese poet (1765-1820)",
-    "sl": 37
+    "name": "Minh Mạng",
+    "desc": "Vietnamese emperor (1791–1841)",
+    "sl": 38
    }
   ],
-  "ZMB": [
+  "VEN": [
    {
-    "name": "Wilbur Smith",
-    "desc": "South African novelist (1933–2021)",
-    "sl": 50
+    "name": "Garbiñe Muguruza",
+    "desc": "Spanish-Venezuelan tennis player",
+    "sl": 63
    },
    {
-    "name": "Patson Daka",
-    "desc": "Zambian association football player",
-    "sl": 37
+    "name": "Salomón Rondón",
+    "desc": "Venezuelan association football player",
+    "sl": 52
    },
    {
-    "name": "Emmanuel Mayuka",
-    "desc": "Zambian footballer",
-    "sl": 31
+    "name": "Dayana Mendoza",
+    "desc": "Venezuelan model, actress and beauty pageant contestant",
+    "sl": 40
    },
    {
-    "name": "Christopher Katongo",
-    "desc": "Zambian footballer",
-    "sl": 29
+    "name": "Gustávo Dudamel",
+    "desc": "Venezuelan conductor and violinist",
+    "sl": 39
    },
    {
-    "name": "Barbra Banda",
-    "desc": "Zambian association football player",
-    "sl": 29
+    "name": "Danny",
+    "desc": "Portuguese footballer",
+    "sl": 39
    }
   ],
   "YEM": [
@@ -5114,43 +5092,43 @@
     "sl": 11
    }
   ],
-  "USA": [
+  "ZMB": [
    {
-    "name": "Michael Jackson",
-    "desc": "American singer, songwriter, record producer, and dancer (1958–2009)",
-    "sl": 324
+    "name": "Wilbur Smith",
+    "desc": "South African novelist (1933–2021)",
+    "sl": 50
    },
    {
-    "name": "Mark Twain",
-    "desc": "American author and humorist (1835–1910)",
-    "sl": 252
+    "name": "Patson Daka",
+    "desc": "Zambian association football player",
+    "sl": 37
    },
    {
-    "name": "Marilyn Monroe",
-    "desc": "American actress and model (1926–1962)",
-    "sl": 242
+    "name": "Emmanuel Mayuka",
+    "desc": "Zambian footballer",
+    "sl": 31
    },
    {
-    "name": "Corbin Bleu",
-    "desc": "American actor (born 1989)",
-    "sl": 225
+    "name": "Christopher Katongo",
+    "desc": "Zambian footballer",
+    "sl": 29
    },
    {
-    "name": "Edgar Allan Poe",
-    "desc": "American writer and literary critic (1809–1849)",
-    "sl": 225
+    "name": "Barbra Banda",
+    "desc": "Zambian association football player",
+    "sl": 29
    }
   ],
   "ZWE": [
    {
     "name": "Tsitsi Dangarembga",
     "desc": "Zimbabwean author and filmmaker",
-    "sl": 48
+    "sl": 49
    },
    {
     "name": "Cara Black",
     "desc": "Zimbabwean tennis player",
-    "sl": 40
+    "sl": 41
    },
    {
     "name": "NoViolet Bulawayo",
@@ -5158,41 +5136,68 @@
     "sl": 30
    },
    {
-    "name": "Tino Kadewere",
-    "desc": "Zimbabwean association football player",
+    "name": "Benjani Mwaruwari",
+    "desc": "Zimbabwean footballer (born 1978)",
     "sl": 27
    },
    {
-    "name": "Benjani Mwaruwari",
-    "desc": "Zimbabwean footballer (born 1978)",
-    "sl": 26
+    "name": "Tino Kadewere",
+    "desc": "Zimbabwean association football player",
+    "sl": 27
    }
   ],
-  "GBR": [
+  "URY": [
    {
-    "name": "Charlie Chaplin",
-    "desc": "English actor and filmmaker (1889–1977)",
-    "sl": 263
+    "name": "Luis Suárez",
+    "desc": "Uruguayan association football player",
+    "sl": 113
    },
    {
-    "name": "Elizabeth II",
-    "desc": "Queen of the United Kingdom from 1952 to 2022 (1926–2022)",
-    "sl": 255
+    "name": "Natalia Oreiro",
+    "desc": "Uruguayan actress, singer, host, and model",
+    "sl": 99
    },
    {
-    "name": "Stephen Hawking",
-    "desc": "British theoretical physicist, cosmologist and author (1942–2018)",
-    "sl": 202
+    "name": "Diego Forlán",
+    "desc": "Uruguayan association football player and manager",
+    "sl": 87
    },
    {
-    "name": "Agatha Christie",
-    "desc": "English mystery and detective writer (1890–1976)",
-    "sl": 199
+    "name": "Edinson Cavani",
+    "desc": "Uruguayan association football player",
+    "sl": 85
    },
    {
-    "name": "Alan Turing",
-    "desc": "English computer scientist (1912–1954)",
-    "sl": 190
+    "name": "Diego Godín",
+    "desc": "Uruguayan association football player (born 1986)",
+    "sl": 76
+   }
+  ],
+  "ESP": [
+   {
+    "name": "Pablo Picasso",
+    "desc": "Spanish painter and sculptor (1881–1973)",
+    "sl": 266
+   },
+   {
+    "name": "Salvador Dalí",
+    "desc": "Spanish artist (1904–1989)",
+    "sl": 248
+   },
+   {
+    "name": "Francisco Goya",
+    "desc": "Spanish painter and printmaker (1746–1828)",
+    "sl": 189
+   },
+   {
+    "name": "Diego Velázquez",
+    "desc": "Spanish painter (1599–1660)",
+    "sl": 169
+   },
+   {
+    "name": "Rafael Nadal",
+    "desc": "Spanish tennis player (born 1986)",
+    "sl": 156
    }
   ]
  }

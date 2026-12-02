@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generatedAt": "2026-11-01T06:10:19.191Z",
+  "generatedAt": "2026-12-02T00:01:39.989Z",
   "source": "Wikidata (CC0)",
   "count": 26
  },
@@ -35,7 +35,7 @@
     {
      "name": "Saladin",
      "desc": "Sultan of Egypt and founder of the Ayyubid dynasty (1137–1193)",
-     "sl": 156
+     "sl": 159
     },
     {
      "name": "Yaşar Kemal",
@@ -112,7 +112,7 @@
     {
      "name": "Rabindranath Tagore",
      "desc": "Bengali poet, philosopher and polymath (1861–1941)",
-     "sl": 248
+     "sl": 250
     },
     {
      "name": "Arifur Rahman",
@@ -171,7 +171,7 @@
     {
      "name": "Salman Khan",
      "desc": "Indian actor and producer (born 1965)",
-     "sl": 105
+     "sl": 106
     },
     {
      "name": "Abdul Ahad Mohmand",
@@ -221,7 +221,12 @@
     {
      "name": "Nh. Dini",
      "desc": "Indonesian writer (1936-2018)",
-     "sl": 21
+     "sl": 23
+    },
+    {
+     "name": "Tiara Andini",
+     "desc": "Indonesian singer and actress (born 2001)",
+     "sl": 23
     },
     {
      "name": "Krisdayanti",
@@ -229,19 +234,14 @@
      "sl": 21
     },
     {
-     "name": "Tiara Andini",
-     "desc": "Indonesian singer and actress (born 2001)",
-     "sl": 21
-    },
-    {
      "name": "Inul Daratista",
      "desc": "Indonesian singer and actress",
-     "sl": 17
+     "sl": 18
     },
     {
-     "name": "Artika Sari Devi",
-     "desc": "Indonesian actress and model",
-     "sl": 16
+     "name": "Benyamin Sueb",
+     "desc": "Indonesian actor, comedian and singer (1939-1995)",
+     "sl": 17
     }
    ]
   },
@@ -258,7 +258,7 @@
     {
      "name": "Al-Adil Kitbugha",
      "desc": "Mamluk Sultan of Egypt 1294-1296",
-     "sl": 20
+     "sl": 21
     },
     {
      "name": "Empress Dowager Xiaozhuang",
@@ -350,9 +350,9 @@
      "sl": 48
     },
     {
-     "name": "Al-Muazzam Turanshah",
-     "desc": "Sultan of Egypt 1249-1250",
-     "sl": 28
+     "name": "Mohammed ben Abdallah",
+     "desc": "Sultan of Morocco (1710–1790)",
+     "sl": 23
     }
    ]
   },
@@ -382,7 +382,7 @@
     {
      "name": "Abu Bakr al-Razi",
      "desc": "Persian polymath, physician, chemist and philosopher (854-925)",
-     "sl": 97
+     "sl": 98
     },
     {
      "name": "Ibn al-Muqaffa'",
@@ -430,7 +430,7 @@
     {
      "name": "Albert Einstein",
      "desc": "German-born theoretical physicist (1879–1955)",
-     "sl": 322
+     "sl": 323
     },
     {
      "name": "Sarah Bernhardt",
@@ -440,7 +440,7 @@
     {
      "name": "Steven Spielberg",
      "desc": "American filmmaker (born 1946)",
-     "sl": 171
+     "sl": 172
     },
     {
      "name": "Isaac Asimov",
@@ -450,7 +450,7 @@
     {
      "name": "Gustav Mahler",
      "desc": "Austrian late-Romantic composer (1860–1911)",
-     "sl": 153
+     "sl": 154
     }
    ]
   },
@@ -467,7 +467,7 @@
     {
      "name": "Garry Kasparov",
      "desc": "Russian chess grandmaster and activist",
-     "sl": 120
+     "sl": 121
     },
     {
      "name": "Aram Khachaturian",
@@ -477,7 +477,7 @@
     {
      "name": "Tigran Petrosian",
      "desc": "Soviet Armenian Grandmaster and World Chess Champion",
-     "sl": 76
+     "sl": 78
     },
     {
      "name": "Ivan Aivazovsky",
@@ -505,13 +505,13 @@
    "famous": [
     {
      "name": "Wole Soyinka",
-     "desc": "Nigerian writer and playwright (born 1934)",
-     "sl": 112
+     "desc": "Nigerian author, playwright, poet, translator, novelist, philosopher, essayist, professor, writer and satirical novelist",
+     "sl": 114
     },
     {
      "name": "Giannis Antetokounmpo",
      "desc": "Nigerian-Greek basketball player (born 1994)",
-     "sl": 62
+     "sl": 63
     },
     {
      "name": "Fela Kuti",
@@ -526,7 +526,7 @@
     {
      "name": "Wizkid",
      "desc": "Nigerian singer and songwriter (born 1990)",
-     "sl": 35
+     "sl": 36
     }
    ]
   },
@@ -551,7 +551,7 @@
     {
      "name": "Giannis Antetokounmpo",
      "desc": "Nigerian-Greek basketball player (born 1994)",
-     "sl": 62
+     "sl": 63
     },
     {
      "name": "Buchi Emecheta",
@@ -561,7 +561,7 @@
     {
      "name": "Genevieve Nnaji",
      "desc": "Nigerian actress, producer, and director",
-     "sl": 46
+     "sl": 47
     },
     {
      "name": "Dr. Alban",
@@ -632,7 +632,7 @@
     {
      "name": "Cetshwayo kaMpande",
      "desc": "King of the Zulu Kingdom (1826–1884)",
-     "sl": 30
+     "sl": 31
     },
     {
      "name": "Mbekezeli Mbokazi",
@@ -656,11 +656,16 @@
     {
      "name": "Ibn Battuta",
      "desc": "14th century Muslim Maghrebi scholar and explorer",
-     "sl": 166
+     "sl": 168
     },
     {
      "name": "Abu Yusuf Yaqub ibn Abd Al-Haqq",
      "desc": "Marinid Sultan of Algeria (r. 1258–1286)",
+     "sl": 24
+    },
+    {
+     "name": "Loubna Abidar",
+     "desc": "Moroccan actress",
      "sl": 24
     },
     {
@@ -671,11 +676,6 @@
     {
      "name": "Flavius Cresconius Corippus",
      "desc": "Roman poet",
-     "sl": 22
-    },
-    {
-     "name": "Abu al-Hasan Ali ibn Uthman",
-     "desc": "Marinid sultan (c.1297–1351)",
      "sl": 22
     }
    ]
@@ -692,7 +692,7 @@
    "famous": [
     {
      "name": "Jean Anouilh",
-     "desc": "French playwright (1910–1987)",
+     "desc": "French playwright and screenwriter (1910–1987)",
      "sl": 77
     },
     {
@@ -713,7 +713,7 @@
     {
      "name": "Joxe Azurmendi",
      "desc": "Basque writer and philosopher",
-     "sl": 17
+     "sl": 18
     }
    ]
   },
@@ -769,7 +769,7 @@
     {
      "name": "Q'orianka Kilcher",
      "desc": "American actress",
-     "sl": 35
+     "sl": 36
     },
     {
      "name": "Luzmila Carpio",
@@ -894,7 +894,7 @@
     {
      "name": "Taika Waititi",
      "desc": "New Zealand filmmaker, actor, and comedian (born 1975)",
-     "sl": 53
+     "sl": 54
     },
     {
      "name": "Wynton Rufer",
@@ -949,14 +949,14 @@
      "sl": 37
     },
     {
+     "name": "Bang Chan",
+     "desc": "Australian-South Korean singer, rapper and music producer (born 1997)",
+     "sl": 27
+    },
+    {
      "name": "Pavlo Li",
      "desc": "Ukrainian actor (1998-2022)",
      "sl": 24
-    },
-    {
-     "name": "Yoon Shi-yoon",
-     "desc": "South Korean actor, born 1986",
-     "sl": 21
     }
    ]
   },
@@ -993,7 +993,7 @@
     {
      "name": "Janet Mock",
      "desc": "American writer, director, producer, TV host and transgender rights activist",
-     "sl": 23
+     "sl": 24
     }
    ]
   },
@@ -1042,7 +1042,7 @@
     {
      "name": "Rossa",
      "desc": "Indonesian singer and actress",
-     "sl": 24
+     "sl": 25
     },
     {
      "name": "Elyana",
